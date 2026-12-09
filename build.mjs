@@ -394,10 +394,9 @@ const reportLinks = [
 ];
 const methodologyLink = ["metodologia", "Metodología"];
 
-function navigation() {
+function reportGridMarkup() {
   return (
-    '<nav class="series-nav" id="reportajes" aria-labelledby="series-title"><div class="series-inner">' +
-    '<h2 id="series-title"></h2><div class="report-grid">' +
+    '<div class="report-grid">' +
     reportLinks
       .map(([slug, label]) => {
         const report = pages.find((page) => page.slug === slug);
@@ -418,7 +417,15 @@ function navigation() {
         );
       })
       .join("") +
-    "</div></div></nav>"
+    "</div>"
+  );
+}
+
+function navigation() {
+  return (
+    '<nav class="series-nav" id="reportajes" aria-label="Reportajes relacionados"><div class="series-inner">' +
+    reportGridMarkup() +
+    "</div></nav>"
   );
 }
 
@@ -499,7 +506,11 @@ function coverMarkup(page, networkCover) {
 
 function pageFooter(page) {
   if (page.slug === "inicio") {
-    return '<footer class="method-footer"><a class="method-link" href="/metodologia/">Metodología</a></footer>';
+    return (
+      '<footer class="series-nav"><div class="series-inner"><nav id="reportajes" aria-label="Otros reportajes">' +
+      reportGridMarkup() +
+      "</nav></div></footer>"
+    );
   }
   const index = reportLinks.findIndex(([slug]) => slug === page.slug);
   if (index === -1) {

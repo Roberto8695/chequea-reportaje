@@ -186,6 +186,7 @@
             "title": "Comentarios realizados en un mismo posteo por minuto",
             "embed": "https://flo.uri.sh/visualisation/31096053/embed",
             "flourishType": "scatter",
+            "eager": true,
             "url": "https://public.flourish.studio/visualisation/31096053/",
             "linkLabel": "Ver en Flourish"
           },
