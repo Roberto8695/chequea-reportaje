@@ -338,7 +338,6 @@ function articleMarkup(page) {
   let prose = "";
   page.blocks.forEach((block, index) => {
     if (
-      block.type === "report-navigation" ||
       block.type === "scrolly" ||
       block.type === "image"
     ) {
@@ -353,7 +352,7 @@ function articleMarkup(page) {
           pictureMarkup(block.image, escape(block.title)) +
           "</figure>";
       } else {
-        html += block.type === "scrolly" ? scrolly(block, id) : navigation();
+        html += scrolly(block, id);
       }
     } else if (block.type === "list") {
       prose +=
@@ -418,14 +417,6 @@ function reportGridMarkup() {
       })
       .join("") +
     "</div>"
-  );
-}
-
-function navigation() {
-  return (
-    '<nav class="series-nav" id="reportajes" aria-label="Reportajes relacionados"><div class="series-inner">' +
-    reportGridMarkup() +
-    "</div></nav>"
   );
 }
 
