@@ -499,6 +499,7 @@
     },
     {
       "type": "scrolly",
+      "compact": true,
       "scenes": [
         {
           "id": "escena-7",
@@ -506,6 +507,7 @@
             "type": "chart",
             "title": "Cuentas creadas en función a las crisis sociales, políticas y económicas que se registraron en Bolivia",
             "embed": "https://flo.uri.sh/visualisation/31113650/embed",
+            "eager": true,
             "url": "https://public.flourish.studio/visualisation/31113650/",
             "linkLabel": "Ver en Flourish"
           },

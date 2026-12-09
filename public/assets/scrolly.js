@@ -341,6 +341,10 @@ if (!reduced.matches && 'IntersectionObserver' in window) {
 }
 
 if (sections.length) {
+  for (const sequence of sections) {
+    const pane = sequence.panes[0];
+    if (pane?.querySelector('.frame-slot[data-eager]')) mount(pane);
+  }
   addEventListener('scroll', schedule, { passive: true });
   addEventListener('resize', schedule);
   addEventListener('pageshow', schedule);

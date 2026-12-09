@@ -185,6 +185,7 @@ function mediaPane(scene, index) {
     body =
       '<div class="frame-slot" ' +
       source +
+      (media.eager ? " data-eager" : "") +
       (media.fitContent ? " data-auto-height" : "") +
       ' data-title="' +
       playerTitle +
