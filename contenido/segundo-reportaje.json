@@ -1,0 +1,223 @@
+{
+  "slug": "segundo-reportaje",
+  "label": "Segundo reportaje",
+  "title": "En el Ministerio de Obras Públicas, los bots impulsaron la idea de modernización del país",
+  "cover": "/assets/portada-ministerio-1.png",
+  "coverAlt": "Ilustración de Zamora, el sello de la Presidencia de Bolivia y una red de bots en Facebook",
+  "coverStyle": "network",
+  "summary": "En la página de Facebook del  Ministerio de Obras Públicas Servicios y Vivienda, los bots  buscaron instalar la imagen de un ministerio que construye y moderniza el país. Las menciones más frecuentes se refieren a obras, caminos e infraestructura, y presentan la gestión como un cambio frente al pasado.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "El ministro de Obras Públicas Servicios y Vivienda, Mauricio Zamora, es parte del círculo de confianza del presidente Rodrigo Paz. "
+        },
+        {
+          "text": "Fue designado",
+          "url": "https://archive.ph/pfog3"
+        },
+        {
+          "text": " por el primer mandatario como coordinador general del proceso de transición gubernamental tras los "
+        },
+        {
+          "text": "resultados del balotaje",
+          "url": "https://www.oep.org.bo/elecciones-generales-2025/"
+        },
+        {
+          "text": " del 19 de octubre de 2025. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Además, según"
+        },
+        {
+          "text": " una columna de El País de Tarija",
+          "url": "https://elpais.bo/la-mano-del-moto/20260712_mauricio-zamora-el-elegido.html"
+        },
+        {
+          "text": ",  el hermano de Zamora, Adrián Zamora L., está casado con una de las hermanas de María Elena Urquidi, la Primera Dama. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "En la página de Facebook del  "
+        },
+        {
+          "text": "Ministerio de Obras Públicas Servicios y Vivienda",
+          "url": "https://www.facebook.com/mopsv.bolivia"
+        },
+        {
+          "text": ", los bots  buscaron instalar la imagen de un ministerio que construye y moderniza el país. Las menciones más frecuentes se refieren a obras, caminos e infraestructura, y presentan la gestión como un cambio frente al pasado. "
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-1",
+          "media": {
+            "type": "chart",
+            "title": "Top 10 de frases más repetidas en el Ministerio de Obras Públicas Servicios y Vivienda",
+            "embed": "/assets/top-10-frases.html",
+            "fitContent": true,
+            "url": "https://drive.google.com/file/d/1d3tWfwKUah7XKG0C_p0Cmi9rZRxM6UOd/view?usp=sharing",
+            "linkLabel": "Ver archivo fuente"
+          },
+          "text": [],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-2",
+          "media": {
+            "type": "video",
+            "title": "Video 17.mp4",
+            "url": "https://drive.google.com/file/d/1xFABJXs_ScCemlOE6qLDzaehnvBggSBI/view?usp=sharing",
+            "src": "/assets/video/1xFABJXs_ScCemlOE6qLDzaehnvBggSBI.mp4",
+            "duration": 7.033333,
+            "audio": false
+          },
+          "text": [
+            [
+              {
+                "text": "Los comentarios se adaptan a cada anuncio, por ejemplo en una publicación del 31 de marzo sobre el memorándum aéreo con Chile recibió, en ocho minutos, una serie de elogios sobre los “cielos abiertos” y la integración regional, "
+              },
+              {
+                "text": "cada uno publicado por entre 13 y 15 cuentas distintas",
+                "marker": "ministerios-6",
+                "underline": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          ],
+          "gap": 56
+        },
+        {
+          "id": "escena-3",
+          "media": {
+            "type": "video",
+            "title": "Video 18.mp4",
+            "url": "https://drive.google.com/file/d/10EN6_6vLTVh3plbOEDW6ZvmxXQ8bWSAi/view?usp=sharing",
+            "src": "/assets/video/10EN6_6vLTVh3plbOEDW6ZvmxXQ8bWSAi.mp4",
+            "duration": 6.783333,
+            "audio": false
+          },
+          "text": [
+            [
+              {
+                "text": "Durante los 53 días de bloqueos, el tono se endureció. Los mensajes contra los manifestantes pasaron de ser casi inexistentes a representar "
+              },
+              {
+                "text": "uno de cada diez comentarios repetidos",
+                "marker": "ministerios-9",
+                "underline": true
+              },
+              {
+                "text": ", con frases que los calificaban de “delincuentes pagados del Chapare” o los responsabilizaban por la suspensión de servicios como la línea naranja del teleférico. Tras el conflicto predominó un registro exclamativo y patriótico, con expresiones como “así se hace patria”, que se sumaron al entusiasmo informal que encabeza el ranking."
+              }
+            ]
+          ],
+          "gap": 56
+        },
+        {
+          "id": "escena-4",
+          "media": {
+            "type": "video",
+            "title": "Video 19.mp4",
+            "url": "https://drive.google.com/file/d/1SMiP3Hdtg9pSd7ecZtUiDSbDnoKlDk8Q/view?usp=sharing",
+            "src": "/assets/video/1SMiP3Hdtg9pSd7ecZtUiDSbDnoKlDk8Q.mp4",
+            "duration": 7.133333,
+            "audio": false
+          },
+          "text": [],
+          "gap": 56
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "El análisis total de los mensajes publicados desde las cuentas de los bots establece un patrón en la que resaltan palabras como \"ministro\", \"Rodrigo\" y \"Zamora\", sugiriendo que el centro de la conversación es el Ministro de Obras Públicas, Mauricio Zamora y el presidente, Rodrigo Paz. Palabras como “felicidades”, “excelente”, “buena”, “gestión”, “gracias”, demuestran que los mensajes inauténticos eran principalmente de respaldo a la gestión de Zamora."
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-5",
+          "media": {
+            "type": "image",
+            "title": "Nube de palabras de los comentarios en Obras Públicas",
+            "images": [
+              {
+                "src": "/assets/segundo-reportaje/nube-de-palabras.jpg",
+                "width": 830,
+                "height": 475,
+                "reveal": [
+                  [335, 268, 353, 64], [240, 33, 56, 303], [442, 200, 163, 72],
+                  [21, 244, 220, 73], [610, 0, 52, 285], [687, 34, 52, 312],
+                  [390, 328, 141, 37], [736, 144, 68, 242], [615, 326, 46, 135],
+                  [287, 264, 52, 134], [478, 169, 130, 36], [504, 132, 93, 34],
+                  [161, 303, 46, 84], [293, 127, 28, 140], [553, 323, 28, 114]
+                ]
+              }
+            ]
+          },
+          "text": [],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "A continuación, se detalla un top 10 de perfiles de los bots que más interactuaron con esta cartera del Estado. "
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-6",
+          "media": {
+            "type": "chart",
+            "title": "Top 10 de perfiles más activos en el Ministerio de Obras Públicas Servicios y Vivienda",
+            "embed": "/assets/perfiles-mopsv.html",
+            "fitContent": true,
+            "url": "https://drive.google.com/file/d/1OHkYyUhZQ_bb7qcAD8ZXOO3kr7-G5GSk/view?usp=sharing",
+            "linkLabel": "Ver archivo fuente"
+          },
+          "text": [],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Desde el área de Comunicación del Ministerio de Obras Públicas, Servicio y Vivienda, indicaron que esta entidad no paga ni contrata ningún servicio de bots, ni tiene partidas para ello. "
+        }
+      ]
+    }
+  ]
+}

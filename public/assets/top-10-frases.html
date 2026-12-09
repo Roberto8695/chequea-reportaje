@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>
+      Top 10 de frases más repetidas en el Ministerio de Obras Públicas
+      Servicios y Vivienda
+    </title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #1c2530;
+        --mut: #6b7785;
+        --grid: #e3e8ee;
+        --axis: #1c2530;
+        --c1: #ef5c78;
+        --c2: #27e2fe;
+        --lw: 230px;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #14181d;
+          --fg: #e8edf2;
+          --mut: #93a0ae;
+          --grid: #2a313a;
+          --axis: #e8edf2;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #14181d;
+        --fg: #e8edf2;
+        --mut: #93a0ae;
+        --grid: #2a313a;
+        --axis: #e8edf2;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+      }
+      .wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 16px;
+      }
+      h1 {
+        font-size: 1.25rem;
+        margin: 0 0 14px;
+      }
+      .chart {
+        position: relative;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: var(--lw) 1fr;
+        align-items: stretch;
+        cursor: default;
+      }
+      .lab {
+        padding: 0 12px 0 0;
+        text-align: right;
+        font-size: 0.85rem;
+        line-height: 1.25;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+      }
+      .track {
+        position: relative;
+        padding: 5px 0;
+        border-left: 1.5px solid var(--axis);
+        border-right: 1px solid var(--grid);
+        background-image: repeating-linear-gradient(
+          to right,
+          transparent 0 calc(20% - 1px),
+          var(--grid) calc(20% - 1px) 20%
+        );
+      }
+      .bar {
+        height: 30px;
+        min-height: 30px;
+        width: 0;
+        background: var(--c1);
+        border-radius: 0 5px 5px 0;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        padding-right: 8px;
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: #0d1b2a;
+        transition:
+          width 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+          background 0.15s;
+      }
+      .row.dim .bar {
+        opacity: 0.55;
+      }
+      .row:hover .bar,
+      .row.on .bar {
+        background: var(--c2);
+        opacity: 1;
+      }
+      .axis {
+        display: grid;
+        grid-template-columns: var(--lw) 1fr;
+      }
+      .ticks {
+        position: relative;
+        height: 22px;
+        border-left: 1.5px solid transparent;
+      }
+      .ticks span {
+        position: absolute;
+        top: 6px;
+        transform: translateX(-50%);
+        font-size: 0.78rem;
+        color: var(--mut);
+      }
+      .xt {
+        text-align: center;
+        color: var(--mut);
+        font-size: 0.82rem;
+        margin: 6px 0 0 var(--lw);
+      }
+      #tip {
+        position: absolute;
+        pointer-events: none;
+        background: var(--bg);
+        color: var(--fg);
+        border: 1px solid var(--grid);
+        border-radius: 8px;
+        padding: 8px 10px;
+        font-size: 0.85rem;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+        display: none;
+        max-width: 280px;
+        z-index: 5;
+      }
+      #tip b {
+        display: block;
+        margin-bottom: 2px;
+      }
+      .note {
+        color: var(--mut);
+        font-size: 0.78rem;
+        margin: 12px 0 0;
+      }
+      @media (max-width: 640px) {
+        .row {
+          grid-template-columns: 1fr;
+        }
+        .lab {
+          justify-content: flex-start;
+          text-align: left;
+          padding: 8px 0 0;
+          font-size: 0.82rem;
+        }
+        .track {
+          padding: 3px 0 4px;
+          border-left-width: 1.5px;
+        }
+        .bar {
+          height: 22px;
+          min-height: 22px;
+        }
+        .axis {
+          grid-template-columns: 1fr;
+        }
+        .axis > div:first-child {
+          display: none;
+        }
+        .xt {
+          margin-left: 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .bar {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>
+        Top 10 de frases más repetidas en el Ministerio de Obras Públicas
+        Servicios y Vivienda
+      </h1>
+      <div class="chart" id="chart">
+        <div id="rows"></div>
+        <div class="axis">
+          <div></div>
+          <div class="ticks" id="ticks"></div>
+        </div>
+        <div class="xt">
+          N° de veces que se repitieron en el periodo analizado
+        </div>
+        <div id="tip"></div>
+      </div>
+      <p class="note">
+        Pasa el cursor (o toca) sobre una barra para ver el detalle.
+      </p>
+      <p class="note">
+        Fuente: Elaboración propia en función a los datos recolectados por
+        ChequeaBolivia.
+      </p>
+    </div>
+    <script>
+      const DATA = [
+        ["ya era hora carajo", 105],
+        ["excelente trabajo ministro zamora", 28],
+        ["que buena noticia real", 24],
+        ["excelentes gestiones", 23],
+        ["que bien carajo", 19],
+        ["excelente trabajo sr ministro", 17],
+        ["fuerza ministro zamora", 17],
+        ["asi se avanza carajo", 16],
+        ["excelente trabajo ministro mauricio zamora", 16],
+        [
+          "este memorandum con chile permitira vuelos mas directos y mayor competencia",
+          15,
+        ],
+      ];
+      const MAX = 125,
+        rows = document.getElementById("rows"),
+        tip = document.getElementById("tip"),
+        chart = document.getElementById("chart");
+      const bars = [];
+      DATA.forEach(([t, v], i) => {
+        const r = document.createElement("div");
+        r.className = "row";
+        r.innerHTML =
+          '<div class="lab"></div><div class="track"><div class="bar"><span>' +
+          v +
+          "</span></div></div>";
+        r.querySelector(".lab").textContent = t;
+        r.addEventListener("pointerenter", (e) => show(e, i, t, v));
+        r.addEventListener("pointermove", (e) => move(e));
+        r.addEventListener("pointerleave", hide);
+        r.addEventListener("pointerdown", (e) => {
+          show(e, i, t, v);
+          move(e);
+        });
+        rows.appendChild(r);
+        bars.push(r);
+      });
+      const tk = document.getElementById("ticks");
+      for (let v = 0; v <= MAX; v += 25) {
+        const s = document.createElement("span");
+        s.style.left = (v / MAX) * 100 + "%";
+        s.textContent = v;
+        tk.appendChild(s);
+      }
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() => {
+          bars.forEach((r, i) => {
+            const b = r.querySelector(".bar");
+            b.style.transitionDelay = i * 60 + "ms";
+            b.style.width = (DATA[i][1] / MAX) * 100 + "%";
+          });
+        }),
+      );
+      function show(e, i, t, v) {
+        bars.forEach((r, j) => {
+          r.classList.toggle("on", j === i);
+          r.classList.toggle("dim", j !== i);
+        });
+        tip.innerHTML =
+          "<b></b>Se repitió <strong>" +
+          v +
+          "</strong> " +
+          (v === 1 ? "vez" : "veces");
+        tip.querySelector("b").textContent = "“" + t + "”";
+        tip.style.display = "block";
+        move(e);
+      }
+      function move(e) {
+        const r = chart.getBoundingClientRect(),
+          tw = tip.offsetWidth;
+        let x = e.clientX - r.left + 14;
+        if (x + tw > r.width) x = e.clientX - r.left - tw - 14;
+        tip.style.left = Math.max(0, x) + "px";
+        tip.style.top = Math.max(0, e.clientY - r.top - 54) + "px";
+      }
+      function hide() {
+        tip.style.display = "none";
+        bars.forEach((r) => r.classList.remove("on", "dim"));
+      }
+    </script>
+  </body>
+</html>

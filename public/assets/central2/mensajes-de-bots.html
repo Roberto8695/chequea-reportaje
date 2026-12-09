@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>
+      Cantidad de mensajes emitidos por los bots en el periodo analizado
+    </title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #1c2530;
+        --mut: #6b7785;
+        --grid: #e3e8ee;
+        --dot: #d3dae2;
+        --c1: #ef5c78;
+        --c2: #27e2fe;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #14181d;
+          --fg: #e8edf2;
+          --mut: #93a0ae;
+          --grid: #2a313a;
+          --dot: #38424d;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #14181d;
+        --fg: #e8edf2;
+        --mut: #93a0ae;
+        --grid: #2a313a;
+        --dot: #38424d;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+      }
+      .wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 16px;
+      }
+      h1 {
+        font-size: 1.25rem;
+        margin: 0 0 4px;
+      }
+      .sub {
+        color: var(--mut);
+        font-size: 0.88rem;
+        margin: 0 0 12px;
+      }
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 18px;
+        font-size: 0.82rem;
+        color: var(--mut);
+        margin: 0 0 6px;
+      }
+      .legend span {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .legend i {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--dot);
+        display: inline-block;
+      }
+      .chart {
+        position: relative;
+      }
+      .panel {
+        padding: 14px 0 12px;
+        border-top: 1px solid var(--grid);
+      }
+      .ph {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 4px 16px;
+        margin-bottom: 8px;
+      }
+      .ph a {
+        color: var(--fg);
+        font-weight: 600;
+        font-size: 0.98rem;
+        text-decoration: underline;
+        text-decoration-color: var(--mut);
+        text-underline-offset: 3px;
+      }
+      .ph a:hover {
+        text-decoration-color: var(--c1);
+      }
+      .stat {
+        font-size: 0.86rem;
+        color: var(--mut);
+      }
+      .stat strong {
+        color: var(--c1);
+        font-size: 1.15rem;
+        font-variant-numeric: tabular-nums;
+        transition: color 0.15s;
+      }
+      .panel.on .stat strong {
+        color: var(--c2);
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        touch-action: pan-y;
+      }
+      #tip {
+        position: absolute;
+        pointer-events: none;
+        background: var(--bg);
+        color: var(--fg);
+        border: 1px solid var(--grid);
+        border-radius: 8px;
+        padding: 8px 10px;
+        font-size: 0.85rem;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+        display: none;
+        max-width: 300px;
+        z-index: 5;
+        line-height: 1.35;
+      }
+      #tip b {
+        display: block;
+        margin-bottom: 3px;
+      }
+      button {
+        margin-top: 6px;
+        border: 1px solid var(--grid);
+        background: none;
+        color: var(--fg);
+        padding: 6px 14px;
+        border-radius: 99px;
+        font-size: 0.85rem;
+        cursor: pointer;
+      }
+      .note {
+        color: var(--mut);
+        font-size: 0.78rem;
+        margin: 10px 0 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>
+        Cantidad de mensajes emitidos por los bots en el periodo analizado
+      </h1>
+      <p class="sub">
+        (Datos recolectados entre el 30 de marzo y el 18 de septiembre)
+      </p>
+      <div class="legend">
+        <span
+          ><svg
+            width="18"
+            height="20"
+            viewBox="-12 -14 24 26"
+            aria-hidden="true"
+          >
+            <path
+              d="M-11 10A11 7 0 0 1 11 10Z"
+              fill="#ef5c78"
+              stroke="#0d1b2a"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <rect
+              x="-10"
+              y="-13"
+              width="20"
+              height="17"
+              rx="4"
+              fill="#ef5c78"
+              stroke="#0d1b2a"
+              stroke-width="2"
+            />
+            <rect x="-6" y="-8" width="4" height="5.5" fill="#0d1b2a" />
+            <rect x="2" y="-8" width="4" height="5.5" fill="#0d1b2a" /></svg
+          >Cada botcito ≈ 1.000 mensajes de bots</span
+        >
+        <span
+          ><i></i>Cada punto gris ≈ 1.000 comentarios de otros perfiles</span
+        >
+      </div>
+      <div class="chart" id="chart">
+        <div id="panels"></div>
+        <div id="tip"></div>
+      </div>
+      <button id="replay" type="button">↻ Repetir animación</button>
+      <p class="note">
+        Pasa el cursor (o toca) sobre un ministerio para ver el detalle.
+      </p>
+      <p class="note">
+        Fuente: Elaboración propia en función a los datos recolectados por
+        ChequeaBolivia.
+      </p>
+    </div>
+    <script>
+      const UNIT = 1000,
+        STEP = 45,
+        T0 = 400;
+      const DATA = [
+        {
+          n: "Ministerio de Obras Públicas Servicios y Vivienda",
+          u: "https://www.facebook.com/mopsv.bolivia",
+          bots: 35891,
+          tot: 184094,
+        },
+        {
+          n: "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+          u: "https://www.facebook.com/MPSMAyABolivia/",
+          bots: 117605,
+          tot: 265143,
+        },
+      ];
+      const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+      const pct = (a, b) => ((a / b) * 100).toFixed(1).replace(".", ",") + "%";
+      const css = (v) =>
+        getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+      const DK = "#0d1b2a",
+        reduce = matchMedia("(prefers-reduced-motion:reduce)").matches;
+      const host = document.getElementById("panels"),
+        tip = document.getElementById("tip"),
+        chart = document.getElementById("chart");
+      const P = DATA.map((d, k) => {
+        const nb = Math.round(d.bots / UNIT),
+          nt = Math.round(d.tot / UNIT);
+        const el = document.createElement("div");
+        el.className = "panel";
+        el.innerHTML =
+          '<div class="ph"><a target="_blank" rel="noopener"></a><div class="stat"><strong></strong> mensajes de bots · <span class="pc"></span> de ' +
+          fmt(d.tot) +
+          " comentarios</div></div><canvas></canvas>";
+        const a = el.querySelector("a");
+        a.textContent = d.n;
+        a.href = d.u;
+        host.appendChild(el);
+        const cv = el.querySelector("canvas");
+        const o = {
+          d,
+          k,
+          nb,
+          nt,
+          el,
+          cv,
+          ctx: cv.getContext("2d"),
+          num: el.querySelector("strong"),
+          pc: el.querySelector(".pc"),
+          cell: 24,
+          cols: 10,
+          W: 0,
+          H: 0,
+        };
+        el.addEventListener("pointerenter", (e) => show(e, o));
+        el.addEventListener("pointermove", move);
+        el.addEventListener("pointerleave", hide);
+        el.addEventListener("pointerdown", (e) => {
+          show(e, o);
+          move(e);
+        });
+        return o;
+      });
+      let hov = -1,
+        start = 0,
+        t = reduce ? 1e9 : 0,
+        raf = 0;
+      function layout() {
+        P.forEach((o) => {
+          const W = o.el.clientWidth;
+          o.W = W;
+          o.cell = W > 760 ? 26 : W > 480 ? 22 : 20;
+          o.cols = Math.max(1, Math.floor(W / o.cell));
+          o.H = Math.ceil(o.nt / o.cols) * o.cell + 4;
+          const dpr = window.devicePixelRatio || 1;
+          o.cv.width = W * dpr;
+          o.cv.height = o.H * dpr;
+          o.cv.style.height = o.H + "px";
+          o.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        });
+      }
+      function rr(c, x, y, w, h, r) {
+        c.beginPath();
+        c.moveTo(x + r, y);
+        c.arcTo(x + w, y, x + w, y + h, r);
+        c.arcTo(x + w, y + h, x, y + h, r);
+        c.arcTo(x, y + h, x, y, r);
+        c.arcTo(x, y, x + w, y, r);
+        c.closePath();
+      }
+      function bot(c, cx, cy, s, col) {
+        c.save();
+        c.translate(cx, cy);
+        c.scale(s, s);
+        c.lineJoin = "round";
+        c.lineWidth = 2.2;
+        c.strokeStyle = DK;
+        c.fillStyle = col;
+        c.beginPath();
+        c.ellipse(0, 10, 11, 7, 0, Math.PI, Math.PI * 2);
+        c.closePath();
+        c.fill();
+        c.stroke();
+        rr(c, -10, -13, 20, 17, 4);
+        c.fill();
+        c.stroke();
+        c.fillStyle = DK;
+        c.fillRect(-6, -8, 4, 5.5);
+        c.fillRect(2, -8, 4, 5.5);
+        c.restore();
+      }
+      const back = (p) => {
+        const c = 1.7,
+          x = p - 1;
+        return 1 + (c + 1) * x * x * x + c * x * x;
+      };
+      function draw() {
+        const c1 = css("--c1"),
+          c2 = css("--c2"),
+          dot = css("--dot");
+        P.forEach((o) => {
+          const c = o.ctx;
+          c.clearRect(0, 0, o.W, o.H);
+          const col = hov === o.k ? c2 : c1,
+            s = (o.cell * 0.84) / 24;
+          let shown = 0;
+          for (let i = 0; i < o.nt; i++) {
+            const x = (i % o.cols) * o.cell + o.cell / 2,
+              y = Math.floor(i / o.cols) * o.cell + o.cell / 2 + 2;
+            let p = -1;
+            if (i < o.nb) {
+              p = Math.min(1, (t - (T0 + i * STEP)) / 350);
+              if (p > 0) shown++;
+            }
+            if (p > 0) {
+              bot(c, x, y, s * Math.max(back(p), 0.01), col);
+            } else {
+              const a = Math.min(1, Math.max(0, (t - i * 2) / 300));
+              c.globalAlpha = a;
+              c.fillStyle = dot;
+              c.beginPath();
+              c.arc(x, y, o.cell * 0.17, 0, 6.2832);
+              c.fill();
+              c.globalAlpha = 1;
+            }
+          }
+          const frac = Math.min(1, Math.max(0, (t - T0) / (o.nb * STEP)));
+          const val = Math.round(o.d.bots * frac);
+          o.num.textContent = fmt(val);
+          o.pc.textContent = pct(val, o.d.tot);
+        });
+      }
+      const END = T0 + Math.max(...P.map((o) => o.nb)) * STEP + 500;
+      function run(ts) {
+        if (!start) start = ts;
+        t = ts - start;
+        draw();
+        if (t < END) raf = requestAnimationFrame(run);
+        else {
+          t = 1e9;
+          draw();
+          raf = 0;
+        }
+      }
+      function play() {
+        cancelAnimationFrame(raf);
+        start = 0;
+        t = 0;
+        hide();
+        raf = requestAnimationFrame(run);
+      }
+      function show(e, o) {
+        hov = o.k;
+        P.forEach((p) => p.el.classList.toggle("on", p === o));
+        if (!raf) draw();
+        const d = o.d;
+        tip.innerHTML =
+          "<b></b><strong>" +
+          fmt(d.bots) +
+          "</strong> mensajes de bots<br>" +
+          pct(d.bots, d.tot) +
+          " de " +
+          fmt(d.tot) +
+          " comentarios";
+        tip.querySelector("b").textContent = d.n;
+        tip.style.display = "block";
+        move(e);
+      }
+      function move(e) {
+        const r = chart.getBoundingClientRect(),
+          tw = tip.offsetWidth;
+        let x = e.clientX - r.left + 14;
+        if (x + tw > r.width) x = e.clientX - r.left - tw - 14;
+        tip.style.left = Math.max(0, x) + "px";
+        tip.style.top = Math.max(0, e.clientY - r.top - 70) + "px";
+      }
+      function hide() {
+        tip.style.display = "none";
+        P.forEach((p) => p.el.classList.remove("on"));
+        if (hov !== -1) {
+          hov = -1;
+          if (!raf) draw();
+        }
+      }
+      document.getElementById("replay").onclick = play;
+      window.addEventListener("resize", () => {
+        layout();
+        if (!raf) draw();
+      });
+      matchMedia("(prefers-color-scheme:dark)").addEventListener(
+        "change",
+        () => {
+          if (!raf) draw();
+        },
+      );
+      layout();
+      if (reduce) {
+        draw();
+      } else {
+        raf = requestAnimationFrame(run);
+      }
+    </script>
+  </body>
+</html>

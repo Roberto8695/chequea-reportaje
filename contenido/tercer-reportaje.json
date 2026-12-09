@@ -1,0 +1,450 @@
+{
+  "slug": "tercer-reportaje",
+  "label": "Tercer reportaje",
+  "title": "En el Ministerio de Producción Sostenible los bost simularon testimonios de afectados por bloqueos",
+  "cover": "/assets/portada-ministerio-2.png",
+  "coverAlt": "Ilustración de Justiniano, el sello de la Presidencia de Bolivia y una red de bots en Facebook",
+  "coverStyle": "network",
+  "summary": "Los comentarios de la granja de bots en esta página buscaban instalar que el ministerio atiende las necesidades cotidianas de la población de menores recursos, a la que los comentarios se refieren de forma reiterada como el “pueblo humilde”.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "El m"
+        },
+        {
+          "text": "inistro de Producción Sostenible, Medio Ambiente y Agua",
+          "url": "https://www.facebook.com/MPSMAyABolivia/"
+        },
+        {
+          "text": ",Óscar Mario Justiniano Pinto, es uno de los hombres más importantes del sector privado del oriente, en el Gabinete del presidente Rodrigo Paz. Antes de incorporarse al ejecutivo, Justiniano"
+        },
+        {
+          "text": " era el presidente",
+          "url": "https://eldeber.com.bo/economia/oscar-mario-justiniano-es-elegido-como-presidente-de-la-federacion-de-empresarios-privados-de-santa-_318240/"
+        },
+        {
+          "text": " de la Federación de Empresarios Privados de Santa Cruz (Fepsc). "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "El Ministro, además, es "
+        },
+        {
+          "text": "miembro del directorio",
+          "url": "https://archive.li/2WOcX"
+        },
+        {
+          "text": " de El Deber, uno de los medios más grandes del país, con sede en Santa Cruz."
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-1",
+          "media": {
+            "type": "video",
+            "title": "Video 20.mp4",
+            "url": "https://drive.google.com/file/d/1nAqTskb78e-JfMbRQPmf2J_L1L2EXXGy/view?usp=sharing",
+            "src": "/assets/video/1nAqTskb78e-JfMbRQPmf2J_L1L2EXXGy.mp4",
+            "duration": 9.9,
+            "audio": false
+          },
+          "text": [
+            [
+              {
+                "text": "Los comentarios de la granja de bots en esta página buscaban instalar que el ministerio atiende las necesidades cotidianas de la población de menores recursos, a la que los comentarios se refieren de forma reiterada como el “pueblo humilde”. "
+              }
+            ]
+          ],
+          "gap": 56
+        },
+        {
+          "id": "escena-2",
+          "media": {
+            "type": "video",
+            "title": "Video 21.mp4",
+            "url": "https://drive.google.com/file/d/1Sir5pT4bGkfOsW0AWywKxyoZsfxHpxkQ/view?usp=sharing",
+            "src": "/assets/video/1Sir5pT4bGkfOsW0AWywKxyoZsfxHpxkQ.mp4",
+            "duration": 4.083333,
+            "audio": false
+          },
+          "text": [],
+          "gap": 56
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Para ello, los bots simulaban ser ciudadanos comunes preocupados por el precio de los alimentos, el abastecimiento, las ferias y la situación de los pequeños productores. "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": [
+        {
+          "text": "Los bots simularon testimonios de afectados por los 53 días de bloqueos",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "layout": "overlay",
+      "heading": "Testimonios de afectados por los 53 días de bloqueos",
+      "scenes": [
+        {
+          "id": "escena-3",
+          "media": {
+            "type": "image",
+            "title": "Testimonio en Facebook (1 de 9)",
+            "images": [
+              {
+                "src": "/assets/tercer-reportaje/testimonio-1.png",
+                "width": 1141,
+                "height": 814
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "Como se observó anteriormente, existió una defensa constante para defender la Ley 1720 de conversión de pequeña a mediana propiedad agraria en Bolivia. Posteriormente, durante los 53 días de bloqueos de mayo y junio, "
+              },
+              {
+                "text": "los comentarios sobre el abastecimiento de alimentos se duplicaron",
+                "marker": "ministerios-36"
+              },
+              {
+                "text": " y aparecieron supuestos testimonios de personas perjudicadas por el conflicto. "
+              }
+            ],
+            [
+              {
+                "text": "Por ejemplo, los bots comentaban como supuestos viajeros que no podían llegar a su destino. "
+              }
+            ],
+            [
+              {
+                "text": "12 Cuentas distintas publicaron el mismo mensaje"
+              }
+            ]
+          ],
+          "gap": 34
+        },
+        {
+          "id": "escena-4",
+          "media": {
+            "type": "image",
+            "title": "Testimonio en Facebook (2 de 9)",
+            "images": [
+              {
+                "src": "/assets/tercer-reportaje/testimonio-2.png",
+                "width": 1135,
+                "height": 823
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "También expresaban preocupación por transportistas detenidos en las rutas y vecinos que pedían que se les permitiera trabajar."
+              }
+            ],
+            [
+              {
+                "text": "12 Cuentas distintas publicaron este mismo mensaje. "
+              }
+            ]
+          ],
+          "gap": 34
+        },
+        {
+          "id": "escena-5",
+          "media": {
+            "type": "image",
+            "title": "Testimonio en Facebook (3 de 9)",
+            "images": [
+              {
+                "src": "/assets/tercer-reportaje/testimonio-3.png",
+                "width": 1866,
+                "height": 838
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "Siete de estos testimonios aparecieron por primera vez a la misma hora del 2 de junio",
+                "marker": "ministerios-45"
+              },
+              {
+                "text": ", cada uno publicado por entre 13 y 22 cuentas distintas. En su mayoría, presentaban a ciudadanos bolivianos del oriente expresando molestia. "
+              }
+            ],
+            [
+              {
+                "text": "22  cuentas distintas publicaron este mensaje en 5 publicaciones distintas."
+              }
+            ]
+          ],
+          "gap": 34
+        },
+        {
+          "id": "escena-6",
+          "media": {
+            "type": "image",
+            "title": "Testimonio en Facebook (4 de 9)",
+            "images": [
+              {
+                "src": "/assets/tercer-reportaje/testimonio-4.png",
+                "width": 1869,
+                "height": 826
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "18 cuentas distintas publicaron este mensaje en 5 publicaciones distintas. "
+              }
+            ]
+          ],
+          "gap": 34
+        },
+        {
+          "id": "escena-7",
+          "media": {
+            "type": "image",
+            "title": "Testimonio en Facebook (5 de 9)",
+            "images": [
+              {
+                "src": "/assets/tercer-reportaje/testimonio-5.png",
+                "width": 1854,
+                "height": 832
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "16 Cuentas distintas  pusieron este mensaje en 5 publicaciones distintas."
+              }
+            ]
+          ],
+          "gap": 34
+        },
+        {
+          "id": "escena-8",
+          "media": {
+            "type": "image",
+            "title": "Testimonio en Facebook (6 de 9)",
+            "images": [
+              {
+                "src": "/assets/tercer-reportaje/testimonio-6.png",
+                "width": 1855,
+                "height": 817
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "16 Cuentas distintas  pusieron este mensaje en 5 publicaciones distintas."
+              }
+            ]
+          ],
+          "gap": 34
+        },
+        {
+          "id": "escena-9",
+          "media": {
+            "type": "image",
+            "title": "Testimonio en Facebook (7 de 9)",
+            "images": [
+              {
+                "src": "/assets/tercer-reportaje/testimonio-7.png",
+                "width": 1861,
+                "height": 832
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "14  cuentas distintas publicaron este mensaje en 5 publicaciones distintas. "
+              }
+            ]
+          ],
+          "gap": 34
+        },
+        {
+          "id": "escena-10",
+          "media": {
+            "type": "image",
+            "title": "Testimonio en Facebook (8 de 9)",
+            "images": [
+              {
+                "src": "/assets/tercer-reportaje/testimonio-8.png",
+                "width": 1857,
+                "height": 820
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "14 cuentas distintas lo comentaron en 4 publicaciones distintas. "
+              }
+            ]
+          ],
+          "gap": 34
+        },
+        {
+          "id": "escena-11",
+          "media": {
+            "type": "image",
+            "title": "Testimonio en Facebook (9 de 9)",
+            "images": [
+              {
+                "src": "/assets/tercer-reportaje/testimonio-9.png",
+                "width": 1873,
+                "height": 814
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "13 cuentas distintas lo pusieron en 4 publicaciones diferentes. "
+              }
+            ]
+          ],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "En el siguiente gráfico se observa un top 10 de frases más repetidas. En el puesto 6 figura "
+        },
+        {
+          "text": "un enlace",
+          "url": "https://archive.ph/BFVOv"
+        },
+        {
+          "text": " con un pequeño error de transcripción que al omitirse nos envía a un video en el que se habla sobre desinformación en torno a la Ley 1720 de conversión de pequeña a mediana propiedad agraria en Bolivia, pero no se muestran casos concretos, sino se aclara que la norma fue abrogada y que “no existen motivos para continuar bloqueando el país”. Añade: “La desinformación causa miedo y división”. "
+        },
+        {
+          "text": "Este enlace",
+          "url": "https://archive.ph/BFVOv"
+        },
+        {
+          "text": " se compartió 40 veces como comentario. "
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-12",
+          "media": {
+            "type": "chart",
+            "title": "Top 10 de frases más repetidas en el Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+            "embed": "/assets/top-10-frases-mpsmaya.html",
+            "fitContent": true,
+            "url": "https://drive.google.com/file/d/1KGz8AVt72OFW_332mj_-ijfOmHRGb3CC/view?usp=sharing",
+            "linkLabel": "Ver archivo fuente"
+          },
+          "text": [],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "En la nube de palabras elaborada en función a los comentarios de los bots predominan palabras positivas y de apoyo como \"excelente\", \"felicidades\", \"gracias\", \"sigan\", \"adelante\", \"buena gestión\" y \"ojalá\". También aparecen temas como desarrollo, economía y familias."
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-13",
+          "anchor": "tercer-reportaje-10-escena-13",
+          "media": {
+            "type": "image",
+            "title": "Nube de palabras de los comentarios en Producción Sostenible",
+            "images": [
+              {
+                "src": "/assets/tercer-reportaje/nube-de-palabras.jpg",
+                "width": 860,
+                "height": 506,
+                "reveal": [
+                  [441, 370, 392, 70], [360, 15, 98, 464], [55, 266, 313, 81],
+                  [60, 349, 294, 80], [454, 130, 69, 239], [647, 61, 58, 302],
+                  [558, 127, 90, 187], [4, 133, 188, 44], [61, 173, 132, 71],
+                  [161, 114, 94, 177], [278, 100, 43, 195], [323, 155, 40, 135],
+                  [501, 213, 59, 159], [432, 101, 135, 32], [694, 198, 40, 113]
+                ]
+              }
+            ]
+          },
+          "text": [],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "A continuación, se detalla un top 10 de perfiles de los bots que más interactuaron con esta cartera del Estado. "
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-14",
+          "media": {
+            "type": "chart",
+            "title": "Top 10 de perfiles más activos en el Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+            "embed": "/assets/perfiles-mpsmaya.html",
+            "fitContent": true,
+            "url": "https://drive.google.com/file/d/11GTNMM25Mzn5YRWODt2mKaOp-RIXetox/view?usp=sharing",
+            "linkLabel": "Ver archivo fuente"
+          },
+          "text": [],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "text": [
+        {
+          "text": "Chequea Bolivia contactó al  Ministerio de Producción Sostenible, Medio Ambiente y Agua y no obtuvo ninguna respuesta hasta el cierre de esta investigación.  "
+        }
+      ]
+    }
+  ]
+}

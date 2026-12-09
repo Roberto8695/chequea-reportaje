@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Cantidad de comentarios por fecha</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #1c2530;
+        --mut: #6b7785;
+        --grid: #e3e8ee;
+        --c1: #ef5c78;
+        --c2: #27e2fe;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #14181d;
+          --fg: #e8edf2;
+          --mut: #93a0ae;
+          --grid: #2a313a;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #14181d;
+        --fg: #e8edf2;
+        --mut: #93a0ae;
+        --grid: #2a313a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+      }
+      .wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 16px;
+      }
+      h1 {
+        font-size: 1.25rem;
+        margin: 0 0 4px;
+      }
+      .sub {
+        color: var(--mut);
+        font-size: 0.88rem;
+        margin: 0 0 12px;
+      }
+      #box {
+        position: relative;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 440px;
+        touch-action: pan-y;
+      }
+      #tip {
+        position: absolute;
+        pointer-events: none;
+        background: var(--bg);
+        color: var(--fg);
+        border: 1px solid var(--grid);
+        border-radius: 8px;
+        padding: 8px 10px;
+        font-size: 0.85rem;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+        display: none;
+        white-space: nowrap;
+        z-index: 5;
+      }
+      #tip b {
+        display: block;
+        margin-bottom: 2px;
+        text-transform: capitalize;
+      }
+      button {
+        margin-top: 10px;
+        border: 1px solid var(--grid);
+        background: none;
+        color: var(--fg);
+        padding: 6px 14px;
+        border-radius: 99px;
+        font-size: 0.85rem;
+        cursor: pointer;
+      }
+      .note {
+        color: var(--mut);
+        font-size: 0.78rem;
+        margin: 8px 0 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Cantidad de comentarios por fecha</h1>
+      <p class="sub" id="sub"></p>
+      <div id="box">
+        <canvas
+          id="cv"
+          role="img"
+          aria-label="Serie diaria de comentarios"
+        ></canvas>
+        <div id="tip"></div>
+      </div>
+      <button id="replay" type="button">↻ Repetir animación</button>
+      <p class="note">
+        Pasa el cursor (o toca) sobre la línea para ver el detalle de cada día.
+      </p>
+      <p class="note">
+        Fuente: Elaboración propia en función a los datos recolectados por
+        ChequeaBolivia.
+      </p>
+    </div>
+    <script>
+      const START = new Date(2026, 2, 30);
+      const V = [
+        87, 333, 1363, 1627, 0, 0, 2361, 627, 785, 2891, 935, 2083, 603, 914,
+        1198, 4543, 5414, 3982, 503, 0, 596, 4292, 2959, 1137, 956, 3376, 315,
+        676, 1523, 1521, 1203, 969, 1113, 196, 1187, 1236, 1227, 457, 455, 289,
+        0, 1265, 2058, 0, 1759, 994, 1327, 340, 1336, 2045, 1795, 1988, 2541,
+        1433, 1778, 1216, 2027, 904, 2010, 1624, 1851, 1136, 487, 1448, 1600,
+        1043, 116, 814, 1458, 886, 980, 1233, 1106, 1021, 1385, 429, 0, 2127,
+        1799, 1199, 1030, 435, 424, 460, 1515, 709, 987, 630, 857, 0, 323, 418,
+        229, 1174, 1443, 721, 148, 0, 351, 501, 398, 1517, 1890, 77, 42, 439,
+        108, 925, 0, 1201, 0, 456, 673, 1821, 1362, 1280, 363, 0, 311, 1162,
+        416, 591, 690, 1665, 535, 265, 642, 1135, 1224, 1454, 1311, 648, 166,
+        475, 583, 1335, 771, 431, 233, 529, 691, 711, 1288, 303, 0, 0, 0, 931,
+        860, 518, 216,
+      ];
+      const N = V.length,
+        MES = [
+          "ene",
+          "feb",
+          "mar",
+          "abr",
+          "may",
+          "jun",
+          "jul",
+          "ago",
+          "sep",
+          "oct",
+          "nov",
+          "dic",
+        ];
+      const dateOf = (i) =>
+        new Date(START.getFullYear(), START.getMonth(), START.getDate() + i);
+      const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+      const total = V.reduce((a, b) => a + b, 0);
+      document.getElementById("sub").textContent =
+        fmt(total) +
+        " comentarios entre el 30 de marzo y el 27 de agosto de 2026";
+      const cv = document.getElementById("cv"),
+        ctx = cv.getContext("2d"),
+        box = document.getElementById("box"),
+        tip = document.getElementById("tip");
+      const M = { l: 48, r: 34, t: 30, b: 30 },
+        YMAX = 6000;
+      const wrap = document.querySelector(".wrap");
+      let H = 440;
+      const css = (v) =>
+        getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+      const reduce = matchMedia("(prefers-reduced-motion:reduce)").matches;
+      const PEAK = V.indexOf(Math.max(...V));
+      let W = 0,
+        prog = reduce ? N - 1 : 0,
+        hover = -1,
+        raf = 0,
+        t0 = 0;
+      const X = (i) => M.l + (i / (N - 1)) * (W - M.l - M.r),
+        Y = (v) => H - M.b - (v / YMAX) * (H - M.t - M.b);
+      function draw() {
+        const surroundingHeight = wrap.offsetHeight - box.offsetHeight;
+        H = Math.max(
+          180,
+          Math.min(440, window.innerHeight - surroundingHeight),
+        );
+        const dpr = window.devicePixelRatio || 1;
+        W = box.clientWidth;
+        cv.width = W * dpr;
+        cv.height = H * dpr;
+        cv.style.height = H + "px";
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, W, H);
+        ctx.font = "11px system-ui,sans-serif";
+        ctx.textBaseline = "middle";
+        ctx.textAlign = "right";
+        for (let v = 0; v <= YMAX; v += 1000) {
+          const y = Y(v);
+          ctx.strokeStyle = css("--grid");
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(M.l, y);
+          ctx.lineTo(W - M.r, y);
+          ctx.stroke();
+          ctx.fillStyle = css("--mut");
+          ctx.fillText(fmt(v), M.l - 6, y);
+        }
+        ctx.textAlign = "center";
+        ctx.textBaseline = "top";
+        ctx.fillStyle = css("--mut");
+        for (let i = 0; i < N; i++) {
+          const d = dateOf(i);
+          if (d.getDate() === 1) {
+            ctx.fillText("1 " + MES[d.getMonth()], X(i), H - M.b + 8);
+          }
+        }
+        ctx.fillText("30 mar", Math.max(X(0), M.l + 8), H - M.b + 8);
+        // línea
+        const last = Math.floor(prog),
+          f = prog - last,
+          c1 = css("--c1");
+        const pts = [];
+        for (let i = 0; i <= last; i++) pts.push([X(i), Y(V[i])]);
+        if (last < N - 1)
+          pts.push([X(last + f), Y(V[last] + (V[last + 1] - V[last]) * f)]);
+        const tipPt = pts[pts.length - 1];
+        const g = ctx.createLinearGradient(0, M.t, 0, H - M.b);
+        g.addColorStop(0, c1 + "40");
+        g.addColorStop(1, c1 + "00");
+        ctx.beginPath();
+        ctx.moveTo(pts[0][0], H - M.b);
+        pts.forEach((p) => ctx.lineTo(p[0], p[1]));
+        ctx.lineTo(tipPt[0], H - M.b);
+        ctx.closePath();
+        ctx.fillStyle = g;
+        ctx.fill();
+        ctx.beginPath();
+        pts.forEach((p, i) =>
+          i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]),
+        );
+        ctx.strokeStyle = c1;
+        ctx.lineWidth = 2;
+        ctx.lineJoin = "round";
+        ctx.stroke();
+        // pico
+        if (prog >= PEAK) {
+          const px = X(PEAK),
+            py = Y(V[PEAK]);
+          ctx.fillStyle = css("--fg");
+          ctx.font = "bold 11px system-ui,sans-serif";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "bottom";
+          ctx.fillText(
+            fmt(V[PEAK]) + " · 15 abr",
+            Math.min(Math.max(px, M.l + 40), W - M.r - 40),
+            py - 8,
+          );
+        }
+        // punto móvil / hover
+        const showTip = prog < N - 1,
+          hi = hover >= 0 && hover <= prog ? hover : -1;
+        if (hi >= 0) {
+          const x = X(hi);
+          ctx.strokeStyle = css("--c2");
+          ctx.lineWidth = 1;
+          ctx.setLineDash([4, 4]);
+          ctx.beginPath();
+          ctx.moveTo(x, M.t);
+          ctx.lineTo(x, H - M.b);
+          ctx.stroke();
+          ctx.setLineDash([]);
+        }
+        const dot = hi >= 0 ? [X(hi), Y(V[hi])] : tipPt;
+        if (dot) bot(dot[0], dot[1]);
+      }
+      function bot(x, y) {
+        const c1 = css("--c1"),
+          c2 = css("--c2"),
+          dk = "#0d1b2a";
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        // forma rosa de fondo
+        ctx.fillStyle = c1;
+        ctx.beginPath();
+        ctx.ellipse(x + 7, y + 3, 16, 13, 0, 0, 6.2832);
+        ctx.fill();
+        ctx.strokeStyle = dk;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        // cuerpo
+        ctx.beginPath();
+        ctx.ellipse(x, y + 13, 14, 8, 0, Math.PI, 6.2832);
+        ctx.closePath();
+        ctx.fillStyle = c2;
+        ctx.fill();
+        ctx.strokeStyle = dk;
+        ctx.lineWidth = 2.2;
+        ctx.stroke();
+        // cabeza cuadrada
+        const l = x - 12,
+          t = y - 18,
+          w = 24,
+          h = 22,
+          r = 5;
+        ctx.beginPath();
+        ctx.moveTo(l + r, t);
+        ctx.arcTo(l + w, t, l + w, t + h, r);
+        ctx.arcTo(l + w, t + h, l, t + h, r);
+        ctx.arcTo(l, t + h, l, t, r);
+        ctx.arcTo(l, t, l + w, t, r);
+        ctx.closePath();
+        ctx.fillStyle = c2;
+        ctx.fill();
+        ctx.strokeStyle = dk;
+        ctx.lineWidth = 2.5;
+        ctx.stroke();
+        // ojos cuadrados
+        ctx.fillStyle = dk;
+        ctx.fillRect(x - 8, y - 12, 5.5, 7);
+        ctx.fillRect(x + 2.5, y - 12, 5.5, 7);
+      }
+      function run(ts) {
+        if (!t0) t0 = ts;
+        prog = Math.min((ts - t0) / 9000, 1) * (N - 1);
+        draw();
+        if (prog < N - 1) raf = requestAnimationFrame(run);
+        else raf = 0;
+      }
+      function play() {
+        cancelAnimationFrame(raf);
+        t0 = 0;
+        prog = 0;
+        hide();
+        raf = requestAnimationFrame(run);
+      }
+      function show(e) {
+        const r = cv.getBoundingClientRect(),
+          x = e.clientX - r.left;
+        const i = Math.round(((x - M.l) / (W - M.l - M.r)) * (N - 1));
+        if (i < 0 || i >= N || i > prog) {
+          hide();
+          return;
+        }
+        hover = i;
+        if (!raf) draw();
+        const d = dateOf(i).toLocaleDateString("es", {
+          weekday: "long",
+          day: "numeric",
+          month: "long",
+          year: "numeric",
+        });
+        tip.innerHTML =
+          "<b>" + d + "</b>Comentarios: <strong>" + fmt(V[i]) + "</strong>";
+        tip.style.display = "block";
+        const tw = tip.offsetWidth;
+        let tx = X(i) + 14;
+        if (tx + tw > W) tx = X(i) - tw - 14;
+        tip.style.left = Math.max(0, tx) + "px";
+        tip.style.top = Math.max(0, Y(V[i]) - 56) + "px";
+      }
+      function hide() {
+        tip.style.display = "none";
+        if (hover !== -1) {
+          hover = -1;
+          if (!raf) draw();
+        }
+      }
+      cv.addEventListener("pointermove", show);
+      cv.addEventListener("pointerdown", show);
+      cv.addEventListener("pointerleave", hide);
+      document.getElementById("replay").onclick = play;
+      window.addEventListener("resize", () => {
+        if (!raf) draw();
+      });
+      matchMedia("(prefers-color-scheme:dark)").addEventListener(
+        "change",
+        () => {
+          if (!raf) draw();
+        },
+      );
+      if (reduce) draw();
+      else play();
+    </script>
+  </body>
+</html>

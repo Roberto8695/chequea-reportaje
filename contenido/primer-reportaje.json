@@ -1,0 +1,1403 @@
+{
+  "slug": "primer-reportaje",
+  "label": "Primer reportaje",
+  "title": "Políticos y empresas con los que interactúa la granja de bots",
+  "cover": "/assets/portada-otras-paginas.png",
+  "coverAlt": "Ilustración de una red de bots conectada con perfiles en Facebook",
+  "coverStyle": "network",
+  "summary": "ChequeaBolivia estableció un red de páginas de Facebook con las que los bots interactuaron. Se identificó el perfil de Facebook verificado de Juan Pablo Velasco, gobernador de Santa Cruz, donde 324 cuentas inauténticas de la granja de bots comentaron positivamente en dos de sus publicaciones. También, se identificó la página de Facebook del excandidato a Gobernador de Beni, Hugo Vargas Roca, donde 235 cuentas inauténticas interactuaron comentando positivamente en dos publicaciones.",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": [
+        {
+          "text": "ChequeaBolivia estableció un red de páginas de Facebook con las que los bots interactuaron. Se identificó el perfil de Facebook verificado de "
+        },
+        {
+          "text": "Juan Pablo Velasco",
+          "url": "https://www.facebook.com/juan.velasco.284254"
+        },
+        {
+          "text": ", gobernador de Santa Cruz, donde 324 cuentas inauténticas de la granja de bots comentaron positivamente en dos de sus publicaciones. También, se identificó la página de Facebook del excandidato a Gobernador de Beni, "
+        },
+        {
+          "text": "Hugo Vargas Roca",
+          "url": "https://www.facebook.com/profile.php?id=100044548419123"
+        },
+        {
+          "text": ", donde 235 cuentas inauténticas interactuaron comentando positivamente en dos publicaciones. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Los bots también interactuaron con Cabaña Santiago, comentando sobre la actividad específica de este negocio, y en menor proporción con Mochila y Sabor y AriaSpazio, con comentarios dirigidos a los ministerios en los que operan, lo que denota un error de automatización."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": [
+        {
+          "text": "Perfil de Facebook del gobernador Juan Pablo Velasco",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-1",
+          "media": {
+            "type": "video",
+            "title": "Denuncia bots contra JP Velasco (1).mp4",
+            "url": "https://drive.google.com/file/d/1sm16cnFfkxjox8gL8g8N3qSgNzDK3yWj/view?usp=sharing",
+            "embed": "https://drive.google.com/file/d/1sm16cnFfkxjox8gL8g8N3qSgNzDK3yWj/preview",
+            "src": "/assets/video/1sm16cnFfkxjox8gL8g8N3qSgNzDK3yWj.mp4",
+            "poster": "/assets/posters/1sm16cnFfkxjox8gL8g8N3qSgNzDK3yWj.webp"
+          },
+          "text": [
+            [
+              {
+                "text": "El "
+              },
+              {
+                "text": "23 de septiembre",
+                "url": "https://drive.google.com/file/d/1sm16cnFfkxjox8gL8g8N3qSgNzDK3yWj/view?usp=sharing"
+              },
+              {
+                "text": " el creador de contenido limbert717 publicó un vídeo denunciando que había “bots de Cerimedo” que estaban operando en las cuentas en Facebook de Juan Pablo Velasco, gobernador de Santa Cruz. "
+              }
+            ]
+          ],
+          "gap": 56
+        },
+        {
+          "id": "escena-3",
+          "media": {
+            "type": "image",
+            "title": "Cuatro cuentas con comentarios idénticos",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image26.webp",
+                "width": 460,
+                "height": 746
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "En la primera captura que el creador muestra se ven cuatro cuentas comentando exactamente lo mismo: "
+              }
+            ]
+          ],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "ChequeaBolivia buscó y encontró los cuatro perfiles y los archivó para que puedan ser revisados aquí ("
+        },
+        {
+          "text": "1",
+          "url": "https://drive.google.com/file/d/1ZurAgMujE-AsG5NpN35Qo4adK_f_8ocG/view?usp=drive_link"
+        },
+        {
+          "text": ") ("
+        },
+        {
+          "text": "2",
+          "url": "https://drive.google.com/file/d/1VbqL_8H3IODfgO5yfax3PjPypxGbIZSx/view?usp=drive_link"
+        },
+        {
+          "text": ") ("
+        },
+        {
+          "text": "3",
+          "url": "https://drive.google.com/file/d/1EdSSLNCYsAkP5rFuCiwey6WE8fESYW5L/view?usp=drive_link"
+        },
+        {
+          "text": ") ("
+        },
+        {
+          "text": "4",
+          "url": "https://drive.google.com/file/d/1oaRyDoIadHzrVyIz_H5Lc7aS3bp7BBlz/view?usp=drive_link"
+        },
+        {
+          "text": "), y comprobó que no tienen amigos ni interacción, siendo que algunos siguen a la página del Ministerio de la Presidencia. Además que búsquedas en reversa muestran que sus fotografías de perfil fueron descargadas de internet y "
+        },
+        {
+          "text": "en realidad le pertenecen a otras personas",
+          "marker": "0"
+        },
+        {
+          "text": ". "
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-4",
+          "media": {
+            "type": "image",
+            "title": "Archivos de perfiles y fotografías de perfil",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image5.webp",
+                "width": 887,
+                "height": 507
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-5",
+          "media": {
+            "type": "image",
+            "title": "Archivos de perfiles y fotografías de perfil",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image19.webp",
+                "width": 1306,
+                "height": 902
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-6",
+          "media": {
+            "type": "image",
+            "title": "Archivos de perfiles y fotografías de perfil",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image31.webp",
+                "width": 907,
+                "height": 600
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-7",
+          "media": {
+            "type": "image",
+            "title": "Archivos de perfiles y fotografías de perfil",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image14.webp",
+                "width": 1542,
+                "height": 807
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-8",
+          "media": {
+            "type": "image",
+            "title": "Archivos de perfiles y fotografías de perfil",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image12.webp",
+                "width": 1122,
+                "height": 767
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-9",
+          "media": {
+            "type": "image",
+            "title": "Archivos de perfiles y fotografías de perfil",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image9.webp",
+                "width": 1046,
+                "height": 672
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-10",
+          "media": {
+            "type": "image",
+            "title": "Archivos de perfiles y fotografías de perfil",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image27.webp",
+                "width": 877,
+                "height": 606
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-11",
+          "anchor": "primer-reportaje-6-escena-11",
+          "media": {
+            "type": "video",
+            "title": "Video original perfil Lucia Aguilar.mp4",
+            "audio": true,
+            "url": "https://drive.google.com/file/d/1h3MsK8om0QZsjbDPpF7xxhTK5QyJKcGH/view?usp=sharing",
+            "embed": "https://drive.google.com/file/d/1h3MsK8om0QZsjbDPpF7xxhTK5QyJKcGH/preview",
+            "src": "/assets/video/1h3MsK8om0QZsjbDPpF7xxhTK5QyJKcGH.mp4",
+            "poster": "/assets/posters/1h3MsK8om0QZsjbDPpF7xxhTK5QyJKcGH.webp"
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-12",
+          "media": {
+            "type": "image",
+            "title": "Archivo de perfiles",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image28.webp",
+                "width": 1607,
+                "height": 692
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-13",
+          "media": {
+            "type": "image",
+            "title": "Otros perfiles con comentarios idénticos",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image18.webp",
+                "width": 315,
+                "height": 471
+              },
+              {
+                "src": "/assets/primer-reportaje/version2-image2.webp",
+                "width": 305,
+                "height": 267
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "En las siguientes capturas del video de limbert717 se ven otros cuatro dos perfiles, también con comentarios idénticos y que pueden ser visitados aquí ("
+              },
+              {
+                "text": "1",
+                "url": "https://drive.google.com/file/d/1WVL4r8U0zD60ioDLSjd1Soh786PGxQ-h/view?usp=sharing"
+              },
+              {
+                "text": ") ("
+              },
+              {
+                "text": "2",
+                "url": "https://drive.google.com/file/d/1fYAW5vy5ugxv6xaI37sM20uBQ2y0wWv2/view?usp=drive_link"
+              },
+              {
+                "text": ") ("
+              },
+              {
+                "text": "3",
+                "url": "https://drive.google.com/file/d/1cZuflTLs2yQIOwcdDlPTRmsOGRNlW5AR/view?usp=drive_link"
+              },
+              {
+                "text": ") ("
+              },
+              {
+                "text": "4",
+                "url": "https://drive.google.com/file/d/1Hl-gcvE8wO3HMoizUubTOh_OgCF2pwH5/view?usp=drive_link"
+              },
+              {
+                "text": "). "
+              }
+            ]
+          ],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "ChequeaBolivia encontró que tres de estos perfiles, además de comentar favorablemente las publicaciones de JP Velasco, también comentaron en apoyo en los Ministerios de Producción Sostenible y Obras Públicas. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Leticia Nascimiento, que comentó en la página de Velasco: "
+        },
+        {
+          "text": "“Me parece una postura muy madura y técnica, defender la economía del departamento es prioridad absoluta”, ",
+          "marker": "2"
+        },
+        {
+          "text": "también comentó otras siete publicaciones del Ministerio de Producción Sostenible a lo largo del mes de mayo. "
+        },
+        {
+          "text": "Click aquí para revisar los comentarios",
+          "url": "https://drive.google.com/file/d/1WMYHSnj0a_dJNFimsZfqZ1jfc3iT13l5/view?usp=sharing"
+        },
+        {
+          "text": ".  "
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-14",
+          "media": {
+            "type": "image",
+            "title": "Evidencia del perfil Leticia Nascimiento",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/comentario-leticia-nascimiento.svg",
+                "width": 867,
+                "height": 662
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Por su parte el perfil Lucia Aguilar, que comentó en la página de Velasco: "
+        },
+        {
+          "text": "“Felicidades JP, de eso se trata liderar: proponer soluciones reales a problemas estructurales de dinero”",
+          "marker": "4"
+        },
+        {
+          "text": ", también comentó: "
+        },
+        {
+          "text": "“de unidad y fervor patriótico nos regalan hoy desde la sede de gobierno”",
+          "marker": "5"
+        },
+        {
+          "text": ", en una publicación del Ministerio de Obras Públicas del "
+        },
+        {
+          "text": "17 de julio",
+          "url": "https://drive.google.com/file/d/1J5M6fq5SbiPRJ-GtrrX1s-yrtUOzeIrs/view?usp=sharing"
+        },
+        {
+          "text": ", en el que se celebraba el 217 aniversario de La Paz. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Mientras que en el Ministerio de Producción Sostenible, este mismo perfil comentó seis publicaciones diferentes en junio, julio y septiembre de este año. Apoyando las acciones de esta cartera y del ministro Óscar Mario Justiniano "
+        },
+        {
+          "text": "Click aquí para revisar los comentarios.",
+          "url": "https://drive.google.com/file/d/1JNCpWwhvwLTe-RIg-nse5GnUav5Gtwmp/view?usp=drive_link"
+        },
+        {
+          "text": "  "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Tras estos hallazgos, se realizó una revisión  de  publicaciones de Velasco, en septiembre, donde se identificaron dos publicaciones, del 21 y 22 de septiembre, que tienen comentarios automatizados hechos por bots, justo días antes a la denuncia publicada por limbert717. "
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "text": [
+        {
+          "text": "Sobre este punto, la Dirección de Comunicación de la Gobernación aclaró que cuando el gobernador Juan Pablo Velasco denunció que se activó una granja de bots, observaron que se envió a la granja de bots a actuar en sus publicaciones que luego fueron denunciadas por limbert717.  ",
+          "i": true
+        },
+        {
+          "text": "   "
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-15",
+          "media": {
+            "type": "video",
+            "title": "JP Velasco 22 de septiembre.mp4",
+            "url": "https://drive.google.com/file/d/1z8W_xduX9xwIHkeEV-p7oghoxvI1HWob/view?usp=drive_link",
+            "embed": "https://drive.google.com/file/d/1z8W_xduX9xwIHkeEV-p7oghoxvI1HWob/preview",
+            "src": "/assets/video/1z8W_xduX9xwIHkeEV-p7oghoxvI1HWob.mp4",
+            "poster": "/assets/posters/1z8W_xduX9xwIHkeEV-p7oghoxvI1HWob.webp"
+          },
+          "text": [
+            [
+              {
+                "text": "En la publicación del "
+              },
+              {
+                "text": "22 de septiembre",
+                "url": "https://drive.google.com/file/d/1xhAYk6VUEKSAJZKrEE8OTufOHK2If-vQ/view?usp=drive_link"
+              },
+              {
+                "text": ", en la que se ve al gobernador Velasco con la senadora de Alianza LIBRE, Tomasa Yarhui, en una reunión para coordinar la solicitud de la la eliminación de los bonos de vacunación en las gobernaciones, el comentario más repetido por los bots es: "
+              },
+              {
+                "text": "“Apoyo total al Gober basta de asumir competencias ajenas con la plata de los cruceños y bolivianos”, ",
+                "marker": "8",
+                "i": true
+              },
+              {
+                "text": "que puede verse en ocho comentarios. ",
+                "marker": "8"
+              }
+            ]
+          ],
+          "gap": 56
+        },
+        {
+          "id": "escena-16",
+          "media": {
+            "type": "video",
+            "title": "Velasco 21 de septiembre.mp4",
+            "url": "https://drive.google.com/file/d/1XeC0TV8BcVPgzaAONMW0lQYy4Jb_zxmv/view?usp=sharing",
+            "embed": "https://drive.google.com/file/d/1XeC0TV8BcVPgzaAONMW0lQYy4Jb_zxmv/preview",
+            "src": "/assets/video/1XeC0TV8BcVPgzaAONMW0lQYy4Jb_zxmv.mp4",
+            "poster": "/assets/posters/1XeC0TV8BcVPgzaAONMW0lQYy4Jb_zxmv.webp"
+          },
+          "text": [
+            [
+              {
+                "text": "En la publicación del "
+              },
+              {
+                "text": "21 de septiembre",
+                "url": "https://drive.google.com/file/d/1MCVFZOnUQvv24JFq-v16H7vB6m-cDSeh/view?usp=drive_link"
+              },
+              {
+                "text": ", en la que se ve a Velasco con el senador de Alianza LIBRE, José Manuel Ormachea, también coordinando la presentación del proyecto de ley para que las gobernaciones dejen de asumir el pago de los bonos de vacunación, algunos de los comentarios más repetidos son: "
+              },
+              {
+                "text": "“Al fin alguien pone el dedo en la llaga con esto de las cargas financieras que ahogan a las regiones, bien por el Gober”",
+                "marker": "9",
+                "i": true
+              },
+              {
+                "text": " y "
+              },
+              {
+                "text": "“Eso es defender el presupuesto con fundamentos claros, firme respaldo a la gestión de JP”. ",
+                "marker": "10",
+                "i": true
+              },
+              {
+                "text": " "
+              }
+            ]
+          ],
+          "gap": 56
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "ChequeaBolivia recolectó los perfiles que comentaron en las publicaciones del 22 y 21 de septiembre, que suman 419, y los cruzó con la base de datos de la granja de bots que opera en el Ministerio de Producción Sostenible y el de Obras Públicas. De los 419 perfiles, 324 son los mismos bots."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "escena-17",
+      "title": "Coincidencias con la base de los ministerios en las publicaciones del 21 y 22 de septiembre",
+      "image": {
+        "src": "/assets/primer-reportaje/conexiones-granja-ministerios-nitido.webp",
+        "width": 2732,
+        "height": 1804
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Vale aclarar que para que un perfil de  una figura/marca personal  en Facebook sea verificado, como en el caso de Velasco, "
+        },
+        {
+          "text": "según lo indicado por Meta en su Centro de Cuentas",
+          "url": "https://www.facebook.com/business/learn/lessons/verify-facebook-instagram-account"
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "es necesario presentar “un documento de identificación oficial con foto, como el pasaporte o el carnet de conducir”.",
+          "marker": "13"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "En contacto con Rolando Schrupp, vocero de la Gobernación de Santa Cruz, este indicó a ChequeaBolivia que hacen seguimiento periódico a las redes sociales e identifican comentarios positivos y negativos, pero que desconocen de dónde surgen porque no realizan ese nivel de control."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "text": [
+        {
+          "text": "“Nosotros creemos mucho en la libertad de expresión. Entonces, simplemente hacemos un monitoreo para tratar de discriminar cuando son comentarios reales y cuando son comentarios automatizados, pero no disponemos ni de la tecnología, ni el nivel de intencionalidad de hacer un seguimiento tan minucioso de saber de dónde se generan los comentarios”, dijo. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Aclaró que ni la Gobernación, ni de forma persona (sic)l contrató a una empresa de marketing que brinde este tipo de servicios. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Añadió que: “Entendemos que se utilizan esas figuras cuando se quiere invisibilizar a alguien y que parezca que en realidad no es orgánico (respecto a los comentarios) sino inorgánico porque es demasiado torpe la granja que se está usando. Desconocemos cuáles son los intereses por detrás”."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": [
+        {
+          "text": "Página de Facebook de Hugo Vargas Roca",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "El segundo político en aparecer en el ecosistema de páginas de Facebook seguidas por esta granja de bots es "
+        },
+        {
+          "text": "Hugo Vargas Roca",
+          "url": "https://www.facebook.com/profile.php?id=100044548419123"
+        },
+        {
+          "text": ", quién fue candidato a gobernador del departamento del Beni en las elecciones subnacionales 2026. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "A diferencia de Velasco, la actividad bot en este perfil se mantuvo a lo largo de la campaña para la primera y segunda vuelta electoral. "
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-18",
+          "media": {
+            "type": "video",
+            "title": "HUGO VARGAS SERÁ GOBERNADOR.mp4",
+            "url": "https://drive.google.com/file/d/1MSWA_ZeH5lP9MNrAjDZLjcHwKPIyaNs9/view?usp=drive_link",
+            "embed": "https://drive.google.com/file/d/1MSWA_ZeH5lP9MNrAjDZLjcHwKPIyaNs9/preview",
+            "src": "/assets/video/1MSWA_ZeH5lP9MNrAjDZLjcHwKPIyaNs9.mp4",
+            "poster": "/assets/posters/1MSWA_ZeH5lP9MNrAjDZLjcHwKPIyaNs9.webp"
+          },
+          "text": [
+            [
+              {
+                "text": "En una publicación del "
+              },
+              {
+                "text": "7 de marzo",
+                "url": "https://drive.google.com/file/d/1SnOAiPkmP4ZSPsm54tIciA1-fX2VmMH1/view?usp=sharing"
+              },
+              {
+                "text": ", antes de la primera vuelta en la que Vargas saluda a sus simpatizantes, "
+              },
+              {
+                "text": "se pueden ver más de 130 comentarios. De los que 57 son comentarios idénticos. ",
+                "marker": "14"
+              }
+            ],
+            [
+              {
+                "text": "El comentario más repetido con cinco intervenciones es: “HUGO VARGAS SERÁ GOBERNADOR”. "
+              }
+            ]
+          ],
+          "gap": 56
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Estos perfiles siguen al Ministerio de Producción Sostenible, a la página Cabaña Santiago, El Deber y la página de Facebook de JP Velasco, que no debe confundirse con el perfil personal verificado que analizamos arriba. Estas cuentas están restringidas, y a excepción de Luis Torres, no es posible rastrear el origen de las imágenes que utilizaron como fotografía de perfil. "
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-19",
+          "media": {
+            "type": "image",
+            "title": "Capturas de perfiles y actividad de las cuentas",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image23.webp",
+                "width": 1312,
+                "height": 630
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-20",
+          "media": {
+            "type": "image",
+            "title": "Capturas de perfiles y actividad de las cuentas",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image16.webp",
+                "width": 1375,
+                "height": 792
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-21",
+          "media": {
+            "type": "image",
+            "title": "Capturas de perfiles y actividad de las cuentas",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image24.webp",
+                "width": 1346,
+                "height": 772
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-22",
+          "media": {
+            "type": "image",
+            "title": "Capturas de perfiles y actividad de las cuentas",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image21.webp",
+                "width": 1199,
+                "height": 862
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-23",
+          "media": {
+            "type": "image",
+            "title": "Capturas de perfiles y actividad de las cuentas",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image29.webp",
+                "width": 1600,
+                "height": 900
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-24",
+          "media": {
+            "type": "video",
+            "title": "Por la unidad y el desarrollo de nuestras tierras ricas.mp4",
+            "url": "https://drive.google.com/file/d/1b-5XH9tRFxUfzrEp7zsWTPRHLJRD4ZD9/view?usp=sharing",
+            "embed": "https://drive.google.com/file/d/1b-5XH9tRFxUfzrEp7zsWTPRHLJRD4ZD9/preview",
+            "src": "/assets/video/1b-5XH9tRFxUfzrEp7zsWTPRHLJRD4ZD9.mp4",
+            "poster": "/assets/posters/1b-5XH9tRFxUfzrEp7zsWTPRHLJRD4ZD9.webp"
+          },
+          "text": [
+            [
+              {
+                "text": "En otra publicación del "
+              },
+              {
+                "text": "16 de abril",
+                "url": "https://drive.google.com/file/d/1Yf79SGAhOGe5wGXIECWUrn8jHY5nz12i/view?usp=sharing"
+              },
+              {
+                "text": ", a tres días de la segunda vuelta por la Gobernación de Beni, en la que se ve un acto de campaña de Vargas Roca, hay más de doscientos comentarios, de los que 124 son comentarios idénticos. "
+              }
+            ],
+            [
+              {
+                "text": "Los más repetidos son: "
+              },
+              {
+                "text": "“Por la unidad y el desarrollo de nuestras tierras ricas, Hugo”",
+                "marker": "16",
+                "i": true
+              },
+              {
+                "text": " ",
+                "i": true
+              },
+              {
+                "text": "y "
+              },
+              {
+                "text": "“Vamos con alegría y esperanza, ¡Hugo Gobernador siempre presente!”",
+                "marker": "17",
+                "i": true
+              },
+              {
+                "text": ". Que fueron repetidos seis veces cada uno. "
+              }
+            ]
+          ],
+          "gap": 56
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-25",
+          "media": {
+            "type": "image",
+            "title": "Capturas de comentarios en la página de Hugo Vargas Roca",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image22.webp",
+                "width": 845,
+                "height": 182
+              },
+              {
+                "src": "/assets/primer-reportaje/version2-image11.webp",
+                "width": 700,
+                "height": 92
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "También existen comentarios que no parecen naturales en Bolivia, como "
+              },
+              {
+                "text": "“Huguito vamos por la victoria definitiva, ",
+                "i": true
+              },
+              {
+                "text": "¡sin mirar atrás buey!",
+                "marker": "18",
+                "i": true
+              },
+              {
+                "text": "” ",
+                "i": true
+              },
+              {
+                "text": "o"
+              },
+              {
+                "text": " “",
+                "i": true
+              },
+              {
+                "text": "Huguito buey,",
+                "marker": "19",
+                "i": true
+              },
+              {
+                "text": " gracias por trabajar con la humildad de los grandes”",
+                "i": true
+              }
+            ]
+          ],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "236 de los bots que comentaron estas dos publicaciones de Vargas Roca, provienen de la misma granja que está activa en el Ministerio de Producción Sostenible y el de Obras Públicas."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "escena-26",
+      "title": "Conexiones de perfiles con las publicaciones de Hugo Vargas Roca del 16 de abril y el 7 de marzo",
+      "image": {
+        "src": "/assets/primer-reportaje/conexiones-vargas-roca-nitido.webp",
+        "width": 1080,
+        "height": 1020
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "ChequeaBolivia contactó a Vargas Roca, quién afirmó que la página de Facebook la administra él mismo y le parece raro porque fue candidato opositor al Gobierno de Rodrigo Paz. "
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "text": [
+        {
+          "text": "“Todos los bots que había más bien eran en contra mía. Yo de ninguna manera. Yo soy de provincia y desconozco y yo de mi parte no he tenido comunicación y no he hecho contratación de absolutamente nadie”, declaró Vargas Roca "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Añadió que desconocía que existían estas prácticas en Facebook. “En honor a la verdad yo no sabía que habían empresas que te podían hacer esa clase de daño o apoyo”, concluyó. "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": [
+        {
+          "text": "Páginas comerciales seguidas por la granja de bots ",
+          "b": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Dentro del ecosistema de páginas seguidas llama la atención que también se encuentren negocios. Por ejemplo, "
+        },
+        {
+          "text": "Cabaña Santiago",
+          "url": "https://drive.google.com/file/d/16N0xoi3uqu8fKVc0Unj7qFf7p70cL6V5/view?usp=drive_link"
+        },
+        {
+          "text": ", que vende ganado, "
+        },
+        {
+          "text": "Mochila y Sabor",
+          "url": "https://drive.google.com/file/d/1LhhPdErP5TARpd-n8vzDRqqDwbZB_nMu/view?usp=drive_link"
+        },
+        {
+          "text": " que declara ser una empresa de turismo, y por último, "
+        },
+        {
+          "text": "AriaSpazio",
+          "url": "https://drive.google.com/file/d/1aYZnyMAP6cy7bW--smghqAUDIpgzLlDS/view?usp=drive_link"
+        },
+        {
+          "text": ", ahora llamada Daniel Villa Arquitectura & Diseño de Interiores."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Pero llaman más la atención los comentarios dispersos en estas páginas, y que no tienen que ver con su actividad comercial. "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": [
+        {
+          "text": "Cabaña Santiago ",
+          "b": true
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "De acuerdo al "
+        },
+        {
+          "text": "sitio web",
+          "url": "https://www.cabanasantiago.com/"
+        },
+        {
+          "text": " de esta empresa, Cabaña Santiago desarrolla “un programa de cría y mejoramiento genético enfocado en la excelencia de las razas cebuinas”.  "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "La actividad bot en esta página inicia el 13 de marzo de este año y continúa hasta el 5 de abril. Sumando 37 publicaciones con cientos de comentarios de bots. "
+        },
+        {
+          "text": "Un promedio de 251 comentarios por publicación",
+          "marker": "22"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-27",
+          "media": {
+            "type": "image",
+            "title": "Comentarios en la página de Cabaña Santiago",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image20.webp",
+                "width": 777,
+                "height": 757
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "A diferencia de las otras páginas de Facebook comerciales, en este caso no hay errores de automatización o comentarios dirigidos a los ministerios. Los bots lanzaron comentarios a favor de Cabaña Santiago y su emprendimiento. "
+              }
+            ]
+          ],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-28",
+          "media": {
+            "type": "video",
+            "title": "comentarios repetidos cabaña Santiago 1.mp4",
+            "url": "https://drive.google.com/file/d/1Ft12TpoXrqWcjCrSvdA5epVQLYo8A0Jc/view?usp=drive_link",
+            "embed": "https://drive.google.com/file/d/1Ft12TpoXrqWcjCrSvdA5epVQLYo8A0Jc/preview",
+            "src": "/assets/video/1Ft12TpoXrqWcjCrSvdA5epVQLYo8A0Jc.mp4",
+            "poster": "/assets/posters/1Ft12TpoXrqWcjCrSvdA5epVQLYo8A0Jc.webp"
+          },
+          "text": [
+            [
+              {
+                "text": "La publicación con más actividad es una del "
+              },
+              {
+                "text": "20 de marzo",
+                "url": "https://drive.google.com/file/d/1ZI-Xnd25xah8Jk_Lb73Jtav2_f3PHHsF/view?usp=drive_link"
+              },
+              {
+                "text": ", en el que se muestran las instalaciones de la empresa ganadera, acumulando 390 comentarios. "
+              },
+              {
+                "text": "De los que, 246 corresponden a bots de la granja de los ministerios investigados.",
+                "marker": "23"
+              },
+              {
+                "text": " "
+              }
+            ],
+            [
+              {
+                "text": "La segunda publicación con más comentarios es una del "
+              },
+              {
+                "text": "22 de marzo",
+                "url": "https://drive.google.com/file/d/1pxGbSpSxg4V7SGHNeJ-aofxEP9X1SIQ-/view?usp=drive_link"
+              },
+              {
+                "text": " con la descripción: “Momentos que vivimos en el 3er Remate Selección Élite Santiago y Amigos”. En esta publicación hay 375 comentarios, "
+              },
+              {
+                "text": "de los que 256 son de perfiles que figuran en la granja de bots del Ministerio de Producción Sostenible y del Ministerio de Obras Públicas. ",
+                "marker": "24"
+              }
+            ],
+            [
+              {
+                "text": "Algunos de los comentarios más repetidos son: “Un remate que abre las puertas a la ganadería del futuro” y “El 3er remate selección élite fue un éxito de ventas técnicas”."
+              }
+            ]
+          ],
+          "gap": 56
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "id": "escena-29",
+      "title": "Conexiones de perfiles con las publicaciones de Cabaña Santiago del 20 y 22 de marzo",
+      "image": {
+        "src": "/assets/primer-reportaje/conexiones-cabana-santiago.png",
+        "width": 2048,
+        "height": 1365
+      }
+    },
+    {
+      "type": "heading",
+      "text": [
+        {
+          "text": "Mochila y sabor ",
+          "b": true
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Esta es una página dedicada al"
+        },
+        {
+          "text": " turismo y la gastronomía",
+          "url": "https://drive.google.com/drive/folders/1QKCKvp4wx6t-p9C6Smh3VYfBhZEWlofL"
+        },
+        {
+          "text": ", con poca actividad reciente. No obstante, muchos de los bots de la granja investigada la siguen."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Se identificó una publicación del "
+        },
+        {
+          "text": "10 de junio",
+          "url": "https://drive.google.com/file/d/19bluvDEOork3Y50mLd8OfA-F-5_i_G44/view?usp=drive_link"
+        },
+        {
+          "text": " en esta página dónde existen dos comentarios dispersos de bots.  "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "El "
+        },
+        {
+          "text": "primero",
+          "url": "https://drive.google.com/file/d/19bluvDEOork3Y50mLd8OfA-F-5_i_G44/view?usp=sharing"
+        },
+        {
+          "text": " es de Nilda Vargas: "
+        },
+        {
+          "text": "“La paz se respeta y se moderniza con obras y servicios eficientes que elevan la calidad de vida de los vecinos”.",
+          "i": true
+        },
+        {
+          "text": " "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Y el "
+        },
+        {
+          "text": "segundo",
+          "url": "https://drive.google.com/file/d/1e56JAPeQxw7Gtw-Ri17YYdrLbe_OcnSq/view?usp=drive_link"
+        },
+        {
+          "text": " es del perfil Leandro Riberos: "
+        },
+        {
+          "text": "“las deudas administrativas del pasado se corrigen con revisiones internas oportunas y optimización de procesos”.",
+          "i": true
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-30",
+          "media": {
+            "type": "image",
+            "title": "Primer comentario en la página Mochila y Sabor",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image1.webp",
+                "width": 1652,
+                "height": 902
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        },
+        {
+          "id": "escena-31",
+          "media": {
+            "type": "image",
+            "title": "Segundo comentario en la página Mochila y Sabor",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image7.webp",
+                "width": 1652,
+                "height": 897
+              }
+            ]
+          },
+          "text": [],
+          "gap": 56
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-32",
+          "media": {
+            "type": "image",
+            "title": "Comentario en la página del Ministerio de Obras Públicas",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image3.webp",
+                "width": 852,
+                "height": 672
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "Este mismo comentario hecho en Mochila y Sabor también fue hecho por otros cuatro bots en una publicación del Ministerio de Obras Públicas del ",
+                "marker": "28"
+              },
+              {
+                "text": "12 de junio",
+                "url": "https://drive.google.com/file/d/1kwe5Vd6RVnBhsyrHzJ68HG8cs4ifFRbS/view?usp=sharing",
+                "marker": "28"
+              },
+              {
+                "text": ",",
+                "marker": "28"
+              },
+              {
+                "text": " durante el conflicto social de 53 días que atravesó Bolivia. Lo que podría atribuirse a un error de quienes están detrás de la granja."
+              }
+            ]
+          ],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Desde Mochila y Sabor, cuando se les consultó si tenían relación con alguna agencia de marketing que brinde servicios de automatización de comentarios con bots, los dueños de esta página indicaron que la página fue creada únicamente con fines académicos y no así comerciales. "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": [
+        {
+          "text": "AriaSpazio",
+          "b": true
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Otra de las páginas más seguidas por la granja de bots es "
+        },
+        {
+          "text": "AriaSpazio",
+          "url": "https://drive.google.com/file/d/1aYZnyMAP6cy7bW--smghqAUDIpgzLlDS/view?usp=drive_link"
+        },
+        {
+          "text": ", una página de diseño de interiores, que recientemente cambió su nombre a Daniel Villa Arquitectura & Diseño de Interiores. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "En esta página se pueden ver tres comentarios hechos por bots el "
+        },
+        {
+          "text": "5",
+          "url": "https://drive.google.com/file/d/1Z3dXbDWCNeaW0BlFxYwu29iJq0KeVmas/view?usp=drive_link"
+        },
+        {
+          "text": " y "
+        },
+        {
+          "text": "19 de mayo",
+          "url": "https://drive.google.com/file/d/1EKZ3vBX1-MQ_FKhS41xXMV6jtspwb_5w/view?usp=drive_link"
+        },
+        {
+          "text": ", y el "
+        },
+        {
+          "text": "16 de junio",
+          "url": "https://drive.google.com/file/d/19HRPqZOYx4QWgA_tARJ9-LYK0-ancC-j/view?usp=drive_link"
+        },
+        {
+          "text": ". Otra vez, durante los conflictos sociales de los 53 días."
+        }
+      ]
+    },
+    {
+      "type": "scrolly",
+      "scenes": [
+        {
+          "id": "escena-33",
+          "media": {
+            "type": "image",
+            "title": "Comentarios en la página de AriaSpazio",
+            "images": [
+              {
+                "src": "/assets/primer-reportaje/version2-image8.webp",
+                "width": 763,
+                "height": 828
+              },
+              {
+                "src": "/assets/primer-reportaje/version2-image6.webp",
+                "width": 766,
+                "height": 840
+              },
+              {
+                "src": "/assets/primer-reportaje/version2-image13.webp",
+                "width": 770,
+                "height": 638
+              }
+            ]
+          },
+          "text": [
+            [
+              {
+                "text": "En este caso, los comentarios son más explícitos en su apoyo al Ministerio de Obras Públicas. "
+              }
+            ]
+          ],
+          "gap": 34
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Los tres perfiles se encuentran en la base de datos de la granja de bots que construyó ChequeaBolivia",
+          "marker": "29"
+        },
+        {
+          "text": " y también siguen a la cuenta del Ministerio de Producción Sostenible y la página de Facebook Daniel Villa Arquitectura & Diseño de Interiores o AriaSpazio.  "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "ChequeaBolivia se contactó con AriaSpazio para consultarles sobre el tema y si tenían algún vínculo con alguna empresa de marketplace que brinde servicios de automatización con bots en Facebook, pero no obtuvo una respuesta hasta el cierre de este artículo. "
+        }
+      ]
+    }
+  ]
+}

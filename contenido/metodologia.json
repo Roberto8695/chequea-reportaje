@@ -1,0 +1,164 @@
+{
+  "slug": "metodologia",
+  "label": "Metodología",
+  "title": "Metodología",
+  "cover": null,
+  "summary": "ChequeaBolivia desarrolla un monitoreo del ecosistema digital, principalmente en redes sociales como Facebook, TikTok e Instagram. A través de este trabajo se identificaron publicaciones de diferentes usuarios (Revisa acá y acá) sobre la acción de supuestos bots en páginas oficiales del Gobierno de Rodrigo Paz y vinculadas con las elecciones subnacionales.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "ChequeaBolivia desarrolla un monitoreo del ecosistema digital, principalmente en redes sociales como Facebook, TikTok e Instagram. A través de este trabajo se identificaron publicaciones de diferentes usuarios (Revisa "
+        },
+        {
+          "text": "acá",
+          "url": "https://drive.google.com/file/d/1iN04mLjfsc-QirNkE0hSB4GSmZwSQTPL/view?usp=sharing"
+        },
+        {
+          "text": " y "
+        },
+        {
+          "text": "acá",
+          "url": "https://drive.google.com/file/d/1tHOPnkmtB9SVZHN0ot_V11y_S9m5izVe/view?usp=sharing"
+        },
+        {
+          "text": ") sobre la acción de supuestos bots en páginas oficiales del Gobierno de Rodrigo Paz y vinculadas con las elecciones subnacionales.  "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Posteriormente, a finales de mayo, el equipo de ChequeaBolivia inició un proceso de recolección manual de evidencia de comentarios y perfiles que interactuaban de forma sospechosa con publicaciones del "
+        },
+        {
+          "text": "Ministerio de Obras Públicas Servicios y Vivienda",
+          "url": "https://www.facebook.com/mopsv.bolivia"
+        },
+        {
+          "text": " y del "
+        },
+        {
+          "text": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+          "url": "https://www.facebook.com/MPSMAyABolivia/"
+        },
+        {
+          "text": ", pero la cantidad de los datos sobrepasó esta labor. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Por esta razón, se activó un trabajo de colaboración con "
+        },
+        {
+          "text": "Chequeado",
+          "url": "https://chequeado.com/"
+        },
+        {
+          "text": ", una iniciativa de verificación de Argentina, que permitió la recolección amplia de comentarios en ambas páginas. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Esta investigación contempla el análisis de:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        [
+          {
+            "text": "184.094 comentarios en 607 publicaciones de la página de Facebook del "
+          },
+          {
+            "text": "Ministerio de Obras Públicas Servicios y Vivienda",
+            "url": "https://www.facebook.com/mopsv.bolivia"
+          },
+          {
+            "text": " difundidas entre el 1 de abril y el 18 de septiembre. "
+          }
+        ],
+        [
+          {
+            "text": "265.143 comentarios en 596 publicaciones de la página de Facebook del  "
+          },
+          {
+            "text": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+            "url": "https://www.facebook.com/MPSMAyABolivia/"
+          },
+          {
+            "text": " difundidas entre el 1 de abril y el 27 de agosto. "
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Para identificar acciones inauténticas impulsadas por cuentas sospechosas y categorizarlas como bots, el equipo de investigación estableció los siguientes indicadores: "
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        [
+          {
+            "text": "Comentarios idénticos repetidos 3 o más veces por diferentes perfiles de Facebook."
+          }
+        ],
+        [
+          {
+            "text": "Estos comentarios deben tener 15 o más caracteres. "
+          }
+        ],
+        [
+          {
+            "text": "Que cuentas distintas comenten la misma publicación en el mismo minuto."
+          }
+        ],
+        [
+          {
+            "text": "Fecha de creación de las cuentas sospechosas. "
+          }
+        ],
+        [
+          {
+            "text": "Actividad con intervalos de tiempo exactos."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": [
+        {
+          "text": "Créditos:",
+          "b": true
+        },
+        {
+          "text": " "
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "text": "Por ChequeaBolivia"
+        }
+      ]
+    }
+  ]
+}

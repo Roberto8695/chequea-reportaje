@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Cuentas inauténticas creadas por mes entre 2022 y 2026</title>
+    <style>
+      :root {
+        --bg: #fff;
+        --fg: #1c2530;
+        --mut: #6b7785;
+        --grid: #e3e8ee;
+        --c1: #ef5c78;
+        --c2: #27e2fe;
+        --c3: #7a3fc4;
+        --hl: rgba(42, 125, 225, 0.08);
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #14181d;
+          --fg: #e8edf2;
+          --mut: #93a0ae;
+          --grid: #2a313a;
+          --c1: #ef5c78;
+          --c2: #27e2fe;
+          --c3: #b88af0;
+          --hl: rgba(39, 226, 254, 0.12);
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #14181d;
+        --fg: #e8edf2;
+        --mut: #93a0ae;
+        --grid: #2a313a;
+        --c1: #ef5c78;
+        --c2: #27e2fe;
+        --c3: #b88af0;
+        --hl: rgba(39, 226, 254, 0.12);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+      }
+      .wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 16px;
+      }
+      h1 {
+        font-size: 1.25rem;
+        margin: 0 0 4px;
+      }
+      .sub {
+        color: var(--mut);
+        font-size: 0.88rem;
+        margin: 0 0 12px;
+      }
+      .legend {
+        display: none;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+      .chip {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        border: 1px solid var(--grid);
+        background: none;
+        color: var(--fg);
+        padding: 5px 10px;
+        border-radius: 99px;
+        font-size: 0.85rem;
+        cursor: pointer;
+      }
+      .chip i {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        display: inline-block;
+      }
+      .chip.off {
+        opacity: 0.4;
+      }
+      .scroll {
+        overflow-x: auto;
+        position: relative;
+      }
+      #box {
+        position: relative;
+        min-width: 1400px;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        touch-action: pan-x pan-y;
+      }
+      #tip {
+        position: absolute;
+        pointer-events: none;
+        background: var(--bg);
+        color: var(--fg);
+        border: 1px solid var(--grid);
+        border-radius: 8px;
+        padding: 8px 10px;
+        font-size: 0.85rem;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+        display: none;
+        white-space: nowrap;
+        z-index: 5;
+      }
+      #tip b {
+        display: block;
+        margin-bottom: 4px;
+      }
+      #tip div {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      #tip i {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        display: inline-block;
+      }
+      .note {
+        color: var(--mut);
+        font-size: 0.78rem;
+        margin-top: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Cuentas inauténticas creadas por mes entre 2022 y 2026</h1>
+      <div class="legend" id="legend"></div>
+      <div
+        class="scroll"
+        tabindex="0"
+        role="region"
+        aria-label="Gráfico mensual con desplazamiento horizontal"
+      >
+        <div id="box">
+          <canvas
+            id="cv"
+            role="img"
+            aria-label="Cuentas inauténticas creadas por mes"
+          ></canvas>
+          <div id="tip"></div>
+        </div>
+      </div>
+      <p class="note">
+        Cada punto representa una cuenta. Desplázate horizontalmente para
+        recorrer los meses. Pasa el cursor o toca un mes para ver el detalle. El
+        total no incluye 5 perfiles que fueron eliminados y cuya fecha de
+        creación no pudo obtenerse.
+      </p>
+      <p class="note">
+        Fuente: Elaboración propia en función a los datos recolectados por
+        ChequeaBolivia.
+      </p>
+    </div>
+    <script>
+      // [Año-Mes, Ambos, Solo MOPSV, Solo MPSMAYA]
+      const RAW = [
+        ["2022-08", 1, 0, 0],
+        ["2022-09", 0, 0, 0],
+        ["2022-10", 0, 0, 0],
+        ["2022-11", 0, 0, 0],
+        ["2022-12", 1, 0, 0],
+        ["2023-01", 0, 0, 0],
+        ["2023-02", 0, 0, 0],
+        ["2023-03", 0, 0, 0],
+        ["2023-04", 0, 0, 0],
+        ["2023-05", 5, 0, 1],
+        ["2023-06", 2, 0, 0],
+        ["2023-07", 1, 0, 0],
+        ["2023-08", 0, 0, 0],
+        ["2023-09", 0, 0, 0],
+        ["2023-10", 0, 0, 0],
+        ["2023-11", 1, 0, 2],
+        ["2023-12", 0, 0, 0],
+        ["2024-01", 0, 0, 0],
+        ["2024-02", 0, 0, 0],
+        ["2024-03", 0, 0, 0],
+        ["2024-04", 0, 0, 0],
+        ["2024-05", 0, 0, 0],
+        ["2024-06", 15, 0, 10],
+        ["2024-07", 24, 0, 6],
+        ["2024-08", 2, 0, 2],
+        ["2024-09", 176, 0, 35],
+        ["2024-10", 7, 0, 0],
+        ["2024-11", 6, 0, 0],
+        ["2024-12", 0, 0, 2],
+        ["2025-01", 33, 0, 24],
+        ["2025-02", 9, 0, 2],
+        ["2025-03", 12, 0, 2],
+        ["2025-04", 5, 0, 1],
+        ["2025-05", 25, 0, 20],
+        ["2025-06", 6, 0, 6],
+        ["2025-07", 5, 0, 2],
+        ["2025-08", 5, 0, 3],
+        ["2025-09", 6, 0, 7],
+        ["2025-10", 1, 0, 0],
+        ["2025-11", 38, 0, 23],
+        ["2025-12", 52, 0, 79],
+        ["2026-01", 59, 0, 64],
+        ["2026-02", 101, 0, 15],
+        ["2026-03", 185, 0, 147],
+        ["2026-04", 124, 0, 588],
+        ["2026-05", 38, 0, 420],
+        ["2026-06", 41, 1, 301],
+        ["2026-07", 58, 2, 131],
+        ["2026-08", 0, 0, 11],
+      ];
+      const MES = [
+        "ene",
+        "feb",
+        "mar",
+        "abr",
+        "may",
+        "jun",
+        "jul",
+        "ago",
+        "sep",
+        "oct",
+        "nov",
+        "dic",
+      ];
+      const MESL = [
+        "enero",
+        "febrero",
+        "marzo",
+        "abril",
+        "mayo",
+        "junio",
+        "julio",
+        "agosto",
+        "septiembre",
+        "octubre",
+        "noviembre",
+        "diciembre",
+      ];
+      const CATS = [{ k: "total", n: "Cuentas creadas", v: "--c1" }];
+      const D = RAW.map((r) => {
+        const [y, m] = r[0].split("-").map(Number);
+        return { ym: r[0], y, m: m - 1, total: r[1] + r[2] + r[3] };
+      });
+      const on = { total: 1 };
+      const cv = document.getElementById("cv"),
+        ctx = cv.getContext("2d"),
+        box = document.getElementById("box"),
+        tip = document.getElementById("tip");
+      const PER = 5,
+        M = { l: 44, r: 10, t: 10, b: 44 };
+      const wrap = document.querySelector(".wrap");
+      let hover = -1,
+        W = 0,
+        bw = 0,
+        d = 0;
+      const css = (v) =>
+        getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+      const tot = (r) => CATS.reduce((s, c) => s + (on[c.k] ? r[c.k] : 0), 0);
+      const T = { total: 0 };
+      D.forEach((r) => CATS.forEach((c) => (T[c.k] += r[c.k])));
+
+      const lg = document.getElementById("legend");
+      CATS.forEach((c) => {
+        const b = document.createElement("button");
+        b.className = "chip";
+        b.innerHTML =
+          '<i style="background:var(' +
+          c.v +
+          ')"></i>' +
+          c.n +
+          " (" +
+          T[c.k] +
+          ")";
+        b.onclick = () => {
+          on[c.k] = on[c.k] ? 0 : 1;
+          b.classList.toggle("off", !on[c.k]);
+          draw();
+        };
+        lg.appendChild(b);
+      });
+      function draw() {
+        const surroundingHeight = wrap.offsetHeight - box.offsetHeight;
+        const H = Math.max(
+          180,
+          Math.min(760, window.innerHeight - surroundingHeight),
+        );
+        const dpr = window.devicePixelRatio || 1;
+        W = box.clientWidth;
+        cv.width = W * dpr;
+        cv.height = H * dpr;
+        cv.style.height = H + "px";
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, W, H);
+        bw = (W - M.l - M.r) / D.length;
+        const max = Math.max(...D.map(tot), 1),
+          ph = H - M.t - M.b;
+        const maxScale = Math.max(...D.map((r) => r.total));
+        d = Math.min((bw - 3) / PER, ph / Math.ceil(maxScale / PER));
+        const px = (n) => (n / PER) * d; // altura en px para n cuentas
+        ctx.font = "11px system-ui,sans-serif";
+        ctx.textBaseline = "middle";
+        ctx.textAlign = "right";
+        const step = maxScale > 400 ? 100 : 50;
+        for (let v = 0; v <= maxScale; v += step) {
+          const y = H - M.b - px(v);
+          ctx.strokeStyle = css("--grid");
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(M.l, y);
+          ctx.lineTo(W - M.r, y);
+          ctx.stroke();
+          ctx.fillStyle = css("--mut");
+          ctx.fillText(v, M.l - 6, y);
+        }
+        if (hover >= 0) {
+          ctx.fillStyle = css("--hl");
+          ctx.fillRect(M.l + hover * bw, M.t, bw, ph);
+        }
+        ctx.textAlign = "center";
+        ctx.textBaseline = "top";
+        D.forEach((r, i) => {
+          const x0 = M.l + i * bw + (bw - PER * d) / 2;
+          let n = 0;
+          CATS.forEach((c) => {
+            if (!on[c.k]) return;
+            ctx.fillStyle = css(i === hover ? "--c2" : c.v);
+            for (let j = 0; j < r[c.k]; j++, n++) {
+              const col = n % PER,
+                row = Math.floor(n / PER);
+              ctx.beginPath();
+              ctx.arc(
+                x0 + col * d + d / 2,
+                H - M.b - row * d - d / 2 - 0.5,
+                Math.max(d / 2 - 0.3, 0.8),
+                0,
+                6.2832,
+              );
+              ctx.fill();
+            }
+          });
+          const cx = M.l + i * bw + bw / 2;
+          ctx.fillStyle = css("--mut");
+          if (bw >= 22 || i % 2 == 0) ctx.fillText(MES[r.m], cx, H - M.b + 6);
+          if (r.m == 0 || i == 0) {
+            ctx.fillStyle = css("--fg");
+            ctx.font = "bold 11px system-ui,sans-serif";
+            ctx.fillText(r.y, cx, H - M.b + 22);
+            ctx.font = "11px system-ui,sans-serif";
+          }
+        });
+      }
+      function show(e) {
+        const rect = cv.getBoundingClientRect(),
+          x = e.clientX - rect.left;
+        let i = Math.floor((x - M.l) / bw);
+        if (i < 0 || i >= D.length) {
+          hide();
+          return;
+        }
+        if (i !== hover) {
+          hover = i;
+          draw();
+        }
+        const r = D[i];
+        tip.innerHTML =
+          "<b>" +
+          MESL[r.m] +
+          " " +
+          r.y +
+          '</b><div><i style="background:var(--c2)"></i>Cuentas creadas: <strong>' +
+          r.total +
+          "</strong></div>";
+        tip.style.display = "block";
+        const tw = tip.offsetWidth;
+        let tx = x + 14;
+        if (tx + tw > W) tx = x - tw - 14;
+        tip.style.left = Math.max(0, tx) + "px";
+        tip.style.top = Math.max(0, e.clientY - rect.top - 40) + "px";
+      }
+      function hide() {
+        tip.style.display = "none";
+        if (hover !== -1) {
+          hover = -1;
+          draw();
+        }
+      }
+      cv.addEventListener("pointermove", show);
+      cv.addEventListener("pointerdown", show);
+      cv.addEventListener("pointerleave", hide);
+      window.addEventListener("resize", draw);
+      matchMedia("(prefers-color-scheme:dark)").addEventListener(
+        "change",
+        draw,
+      );
+      draw();
+    </script>
+  </body>
+</html>
