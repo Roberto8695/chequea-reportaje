@@ -1127,7 +1127,7 @@ button {
     180deg,
     #021c3d12,
     #021c3d9e 40%,
-    #021c3db8 66%,
+    #021c3db8 65%,
     var(--navy) 100%
   );
   pointer-events: none;
