@@ -396,7 +396,7 @@ const methodologyLink = ["metodologia", "Metodología"];
 function navigation() {
   return (
     '<nav class="series-nav" id="reportajes" aria-labelledby="series-title"><div class="series-inner">' +
-    '<h2 id="series-title">Reportajes</h2><div class="report-grid">' +
+    '<h2 id="series-title"></h2><div class="report-grid">' +
     reportLinks
       .map(([slug, label]) => {
         const report = pages.find((page) => page.slug === slug);
