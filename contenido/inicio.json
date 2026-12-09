@@ -1,7 +1,7 @@
 {
   "slug": "inicio",
   "label": "Página Central",
-  "title": "Una granja de casi 3 mil bots actúa de forma coordinada en Bolivia impulsando narrativas favorables al Gobierno de Paz",
+  "title": "Una granja de casi 3 mil bots actúa de forma coordinada en Bolivia simulando narrativas favorables al Gobierno de Paz",
   "cover": "/assets/portada-central.webp",
   "summary": "ChequeaBolivia descubrió una red de 2.957 cuentas de Facebook que actúan de forma coordinada en publicaciones de dos ministerios del Gobierno del presidente Rodrigo Paz. La investigación revela comentarios idénticos, actividad sincronizada, y señales que apuntan al uso de inteligencia artificial. También se encontraron similitudes con perfiles que han interactuado con publicaciones de políticos y empresas.",
   "blocks": [
@@ -184,10 +184,10 @@
           "media": {
             "type": "chart",
             "title": "Comentarios realizados en un mismo posteo por minuto",
-            "embed": "https://flo.uri.sh/visualisation/31096053/embed",
+            "embed": "https://flo.uri.sh/visualisation/31199443/embed",
             "flourishType": "scatter",
             "eager": true,
-            "url": "https://public.flourish.studio/visualisation/31096053/",
+            "url": "https://public.flourish.studio/visualisation/31199443/",
             "linkLabel": "Ver en Flourish"
           },
           "text": [],

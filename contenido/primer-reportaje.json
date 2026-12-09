@@ -556,14 +556,10 @@
       ]
     },
     {
-      "type": "image",
+      "type": "chart",
       "id": "escena-17",
       "title": "Coincidencias con la base de los ministerios en las publicaciones del 21 y 22 de septiembre",
-      "image": {
-        "src": "/assets/primer-reportaje/conexiones-granja-ministerios-nitido.webp",
-        "width": 2732,
-        "height": 1804
-      }
+      "src": "/assets/grafico.html"
     },
     {
       "type": "paragraph",
@@ -907,14 +903,10 @@
       ]
     },
     {
-      "type": "image",
+      "type": "chart",
       "id": "escena-26",
       "title": "Conexiones de perfiles con las publicaciones de Hugo Vargas Roca del 16 de abril y el 7 de marzo",
-      "image": {
-        "src": "/assets/primer-reportaje/conexiones-vargas-roca-nitido.webp",
-        "width": 1080,
-        "height": 1020
-      }
+      "src": "/assets/grafico-hugo.html"
     },
     {
       "type": "paragraph",
@@ -1113,14 +1105,10 @@
       ]
     },
     {
-      "type": "image",
+      "type": "chart",
       "id": "escena-29",
       "title": "Conexiones de perfiles con las publicaciones de Cabaña Santiago del 20 y 22 de marzo",
-      "image": {
-        "src": "/assets/primer-reportaje/conexiones-cabana-santiago.png",
-        "width": 2048,
-        "height": 1365
-      }
+      "src": "/assets/grafico-cabana.html"
     },
     {
       "type": "heading",

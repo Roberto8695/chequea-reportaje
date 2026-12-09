@@ -379,13 +379,9 @@ button {
   border-inline-start: 4px solid var(--pink);
 }
 .article a {
-  text-decoration-color: #087492;
-  text-decoration-thickness: 1.5px;
-  text-underline-offset: 0.17em;
+  color: #FF2768;
+  text-decoration: none;
   overflow-wrap: anywhere;
-}
-.article a:hover {
-  text-decoration-color: var(--pink);
 }
 .scrolly {
   --stage-height: clamp(420px, 75svh, 740px);
@@ -462,6 +458,27 @@ button {
 .scrolly-fit-content .scene-media figcaption,
 .scrolly-fit-content .story-steps {
   display: none;
+}
+.scrolly-bare {
+  background: transparent;
+  border: 0;
+}
+.scrolly-bare .sticky-stage {
+  padding: 0;
+  background: transparent;
+}
+.scrolly-bare .scene-image {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+.scrolly-bare .gallery {
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
 }
 .sticky-stage,
 .story-steps {
@@ -674,6 +691,17 @@ button {
 .article-image .picture,
 .article-image img {
   height: auto;
+}
+.article-chart {
+  width: min(100%, 900px);
+  margin: 1.5rem auto;
+}
+.article-chart iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  border: 0;
 }
 .scene-image {
   position: relative;

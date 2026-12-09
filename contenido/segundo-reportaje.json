@@ -159,6 +159,7 @@
     },
     {
       "type": "scrolly",
+      "bare": true,
       "scenes": [
         {
           "id": "escena-5",

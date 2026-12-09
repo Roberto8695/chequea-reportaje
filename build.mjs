@@ -296,6 +296,7 @@ function scrollySection(block, id) {
     (hasFlourish ? " scrolly-flourish" : "") +
     (fitContent ? " scrolly-fit-content" : "") +
     (block.compact ? " scrolly-compact" : "") +
+    (block.bare ? " scrolly-bare" : "") +
     (block.layout === "overlay" ? " scrolly-overlay" : "") +
     (soloType ? " scrolly-solo-" + soloType : "") +
     '" aria-label="' +
@@ -339,7 +340,8 @@ function articleMarkup(page) {
   page.blocks.forEach((block, index) => {
     if (
       block.type === "scrolly" ||
-      block.type === "image"
+      block.type === "image" ||
+      block.type === "chart"
     ) {
       if (prose) html += '<div class="reading">' + prose + "</div>";
       prose = "";
@@ -351,6 +353,15 @@ function articleMarkup(page) {
           '">' +
           pictureMarkup(block.image, escape(block.title)) +
           "</figure>";
+      } else if (block.type === "chart") {
+        html +=
+          '<figure class="article-chart" id="' +
+          escape(id + "-" + block.id) +
+          '"><iframe src="' +
+          href(block.src) +
+          '" title="' +
+          escape(block.title) +
+          '" width="900" height="600" loading="lazy"></iframe></figure>';
       } else {
         html += scrolly(block, id);
       }

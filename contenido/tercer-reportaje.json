@@ -385,6 +385,7 @@
     },
     {
       "type": "scrolly",
+      "bare": true,
       "scenes": [
         {
           "id": "escena-13",
